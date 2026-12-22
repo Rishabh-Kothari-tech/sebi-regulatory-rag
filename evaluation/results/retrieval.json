@@ -1,0 +1,9130 @@
+{
+ "questions": 25,
+ "chunks": 471,
+ "embedding_model": "all-MiniLM-L6-v2",
+ "candidates": 25,
+ "rrf_k": 60,
+ "versions": {
+  "sentence-transformers": "6.3.0",
+  "torch": "2.16.0",
+  "rank-bm25": "0.2.2",
+  "faiss-cpu": "1.16.1",
+  "pymupdf": "2.3"
+ },
+ "results": {
+  "bm25": {
+   "mrr@25": 0.6510476190476191,
+   "top_1_provision_accuracy": 0.56,
+   "recall@1": 0.46,
+   "recall@3": 0.78,
+   "recall@5": 0.82,
+   "recall@8": 0.96,
+   "precision@1": 0.48,
+   "precision@3": 0.26666666666666666,
+   "precision@5": 0.168,
+   "precision@8": 0.125,
+   "ndcg@1": 0.48,
+   "ndcg@3": 0.6507118384249099,
+   "ndcg@5": 0.6661859507142915,
+   "ndcg@8": 0.7167521564889932,
+   "questions": [
+    {
+     "id": "material-event-timeline",
+     "ranks_of_relevant": {
+      "LODR_2015_64": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_289",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_176",
+       "citation": "Regulation 64C"
+      },
+      {
+       "id": "LODR_2015_182",
+       "citation": "Regulation 64H"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": true
+    },
+    {
+     "id": "board-meeting-intimation",
+     "ranks_of_relevant": {
+      "LODR_2015_61": 7
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_61",
+       "citation": "Regulation 29"
+      },
+      {
+       "id": "LODR_2015_290",
+       "citation": "Schedule IV"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.3333333333333333
+     },
+     "rr": 0.14285714285714285,
+     "top_1_provision": false
+    },
+    {
+     "id": "financial-results-deadline",
+     "ranks_of_relevant": {
+      "LODR_2015_80": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_80",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_118",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_290",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_78",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_120",
+       "citation": "Regulation 52"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "audit-committee-composition",
+     "ranks_of_relevant": {
+      "LODR_2015_35": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_240",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      },
+      {
+       "id": "LODR_2015_35",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_241",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": false
+    },
+    {
+     "id": "risk-committee-meetings",
+     "ranks_of_relevant": {
+      "LODR_2015_39": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_242",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_40",
+       "citation": "Regulation 21"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "board-meeting-frequency",
+     "ranks_of_relevant": {
+      "LODR_2015_31": 6
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_31",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_156",
+       "citation": "Regulation 62G"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.3562071871080222
+     },
+     "rr": 0.16666666666666666,
+     "top_1_provision": false
+    },
+    {
+     "id": "maximum-directorships",
+     "ranks_of_relevant": {
+      "LODR_2015_34": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_34",
+       "citation": "Regulation 17A"
+      },
+      {
+       "id": "LODR_2015_154",
+       "citation": "Regulation 62E"
+      },
+      {
+       "id": "LODR_2015_53",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_52",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_149",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_168",
+       "citation": "Regulation 62O"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "cfo-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_58": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_244",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_51",
+       "citation": "Regulation 24A"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "compliance-officer-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_11": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_192",
+       "citation": "Regulation 73"
+      },
+      {
+       "id": "LODR_2015_306",
+       "citation": "Schedule VII"
+      },
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_107",
+       "citation": "Regulation 45"
+      },
+      {
+       "id": "LODR_2015_13",
+       "citation": "Regulation 7"
+      },
+      {
+       "id": "LODR_2015_238",
+       "citation": "Schedule II"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "document-preservation",
+     "ranks_of_relevant": {
+      "LODR_2015_15": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_15",
+       "citation": "Regulation 9"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_305",
+       "citation": "Schedule VII"
+      },
+      {
+       "id": "LODR_2015_6",
+       "citation": "Regulation 4"
+      },
+      {
+       "id": "LODR_2015_307",
+       "citation": "Schedule VII"
+      },
+      {
+       "id": "LODR_2015_16",
+       "citation": "Regulation 10"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "investor-grievances",
+     "ranks_of_relevant": {
+      "LODR_2015_19": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_445",
+       "citation": "Schedule X, item 108"
+      },
+      {
+       "id": "LODR_2015_19",
+       "citation": "Regulation 13"
+      },
+      {
+       "id": "LODR_2015_287",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_202",
+       "citation": "Regulation 83"
+      },
+      {
+       "id": "LODR_2015_140",
+       "citation": "Regulation 61A"
+      },
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_20",
+       "citation": "Regulation 14"
+      },
+      {
+       "id": "LODR_2015_298",
+       "citation": "Schedule V, item 2"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "shareholding-pattern",
+     "ranks_of_relevant": {
+      "LODR_2015_69": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_70",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_188",
+       "citation": "Regulation 69"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_187",
+       "citation": "Regulation 68"
+      },
+      {
+       "id": "LODR_2015_71",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_93",
+       "citation": "Regulation 37"
+      },
+      {
+       "id": "LODR_2015_294",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": false
+    },
+    {
+     "id": "promoter-reclassification-events",
+     "ranks_of_relevant": {
+      "LODR_2015_74": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_71",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_73",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_70",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_202",
+       "citation": "Regulation 83"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "record-date-equity",
+     "ranks_of_relevant": {
+      "LODR_2015_102": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_103",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "record-date-debt",
+     "ranks_of_relevant": {
+      "LODR_2015_138": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_178",
+       "citation": "Regulation 64D"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_177",
+       "citation": "Regulation 64C"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "voting-results",
+     "ranks_of_relevant": {
+      "LODR_2015_105": 5
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_118",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_105",
+       "citation": "Regulation 44"
+      },
+      {
+       "id": "LODR_2015_168",
+       "citation": "Regulation 62O"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_57",
+       "citation": "Regulation 26"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.38685280723454163,
+      "8": 0.38685280723454163
+     },
+     "rr": 0.2,
+     "top_1_provision": false
+    },
+    {
+     "id": "debt-payment-certificate",
+     "ranks_of_relevant": {
+      "LODR_2015_133": 6
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_177",
+       "citation": "Regulation 64C"
+      },
+      {
+       "id": "LODR_2015_277",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_114",
+       "citation": "Regulation 49"
+      },
+      {
+       "id": "LODR_2015_328",
+       "citation": "Schedule IX, item 16A"
+      },
+      {
+       "id": "LODR_2015_133",
+       "citation": "Regulation 57"
+      },
+      {
+       "id": "LODR_2015_131",
+       "citation": "Regulation 56"
+      },
+      {
+       "id": "LODR_2015_279",
+       "citation": "Schedule III"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.3562071871080222
+     },
+     "rr": 0.16666666666666666,
+     "top_1_provision": false
+    },
+    {
+     "id": "hvdle-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_146": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_146",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_22",
+       "citation": "Regulation 15"
+      },
+      {
+       "id": "LODR_2015_144",
+       "citation": "Regulation 62A"
+      },
+      {
+       "id": "LODR_2015_174",
+       "citation": "Regulation 64A"
+      },
+      {
+       "id": "LODR_2015_124",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_147",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_154",
+       "citation": "Regulation 62E"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "security-receipts-events",
+     "ranks_of_relevant": {
+      "LODR_2015_208": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_285",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_116",
+       "citation": "Regulation 51"
+      },
+      {
+       "id": "LODR_2015_207",
+       "citation": "Regulation 87A"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_202",
+       "citation": "Regulation 83"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "social-enterprise-events",
+     "ranks_of_relevant": {
+      "LODR_2015_219": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_219",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_220",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_221",
+       "citation": "Regulation 91E"
+      },
+      {
+       "id": "LODR_2015_216",
+       "citation": "Regulation 91A"
+      },
+      {
+       "id": "LODR_2015_218",
+       "citation": "Regulation 91C"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_217",
+       "citation": "Regulation 91B"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "exchange-penalties",
+     "ranks_of_relevant": {
+      "LODR_2015_231": 10
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_175",
+       "citation": "Regulation 64B"
+      },
+      {
+       "id": "LODR_2015_174",
+       "citation": "Regulation 64A"
+      },
+      {
+       "id": "LODR_2015_92",
+       "citation": "Regulation 37"
+      },
+      {
+       "id": "LODR_2015_260",
+       "citation": "Schedule III, item 19"
+      },
+      {
+       "id": "LODR_2015_230",
+       "citation": "Regulation 97"
+      },
+      {
+       "id": "LODR_2015_196",
+       "citation": "Regulation 77"
+      },
+      {
+       "id": "LODR_2015_310",
+       "citation": "Schedule VIII"
+      },
+      {
+       "id": "LODR_2015_52",
+       "citation": "Regulation 25"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "rr": 0.1,
+     "top_1_provision": false
+    },
+    {
+     "id": "auditor-resignation",
+     "ranks_of_relevant": {
+      "LODR_2015_252": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_252",
+       "citation": "Schedule III, item 7"
+      },
+      {
+       "id": "LODR_2015_279",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_288",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_297",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_287",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_51",
+       "citation": "Regulation 24A"
+      },
+      {
+       "id": "LODR_2015_239",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_90",
+       "citation": "Regulation 36"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "material-rpt-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_42": 1,
+      "LODR_2015_469": 6
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_42",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_161",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_469",
+       "citation": "Schedule XI, item 2; Schedule XII"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      }
+     ],
+     "recall": {
+      "1": 0.5,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.25
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 0.6131471927654584,
+      "5": 0.6131471927654584,
+      "8": 0.8315546295836225
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "omnibus-approval",
+     "ranks_of_relevant": {
+      "LODR_2015_45": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_161",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_160",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_41",
+       "citation": "Regulation 22"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "dividend-policy",
+     "ranks_of_relevant": {
+      "LODR_2015_103": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_103",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_372",
+       "citation": "Schedule X, item 35"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_276",
+       "citation": "Schedule III, item 13"
+      },
+      {
+       "id": "LODR_2015_289",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_140",
+       "citation": "Regulation 61A"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    }
+   ]
+  },
+  "dense": {
+   "mrr@25": 0.5282380952380953,
+   "top_1_provision_accuracy": 0.56,
+   "recall@1": 0.36,
+   "recall@3": 0.62,
+   "recall@5": 0.7,
+   "recall@8": 0.86,
+   "precision@1": 0.36,
+   "precision@3": 0.21333333333333332,
+   "precision@5": 0.14400000000000002,
+   "precision@8": 0.11,
+   "ndcg@1": 0.36,
+   "ndcg@3": 0.5132117044267424,
+   "ndcg@5": 0.5459128790390597,
+   "ndcg@8": 0.6012763365634516,
+   "questions": [
+    {
+     "id": "material-event-timeline",
+     "ranks_of_relevant": {
+      "LODR_2015_64": 6
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_245",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_116",
+       "citation": "Regulation 51"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.3562071871080222
+     },
+     "rr": 0.16666666666666666,
+     "top_1_provision": false
+    },
+    {
+     "id": "board-meeting-intimation",
+     "ranks_of_relevant": {
+      "LODR_2015_61": null
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_116",
+       "citation": "Regulation 51"
+      },
+      {
+       "id": "LODR_2015_190",
+       "citation": "Regulation 71"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_225",
+       "citation": "Regulation 94"
+      },
+      {
+       "id": "LODR_2015_202",
+       "citation": "Regulation 83"
+      },
+      {
+       "id": "LODR_2015_226",
+       "citation": "Regulation 94A"
+      },
+      {
+       "id": "LODR_2015_218",
+       "citation": "Regulation 91C"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "rr": 0.0,
+     "top_1_provision": false
+    },
+    {
+     "id": "financial-results-deadline",
+     "ranks_of_relevant": {
+      "LODR_2015_80": 6
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_118",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_190",
+       "citation": "Regulation 71"
+      },
+      {
+       "id": "LODR_2015_189",
+       "citation": "Regulation 70"
+      },
+      {
+       "id": "LODR_2015_78",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_80",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_357",
+       "citation": "Schedule X, item 20"
+      },
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.3562071871080222
+     },
+     "rr": 0.16666666666666666,
+     "top_1_provision": false
+    },
+    {
+     "id": "audit-committee-composition",
+     "ranks_of_relevant": {
+      "LODR_2015_35": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      },
+      {
+       "id": "LODR_2015_35",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_55",
+       "citation": "Regulation 26"
+      },
+      {
+       "id": "LODR_2015_241",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_240",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_168",
+       "citation": "Regulation 62O"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": true
+    },
+    {
+     "id": "risk-committee-meetings",
+     "ranks_of_relevant": {
+      "LODR_2015_39": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_244",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_40",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_31",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "board-meeting-frequency",
+     "ranks_of_relevant": {
+      "LODR_2015_31": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_31",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_156",
+       "citation": "Regulation 62G"
+      },
+      {
+       "id": "LODR_2015_55",
+       "citation": "Regulation 26"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "maximum-directorships",
+     "ranks_of_relevant": {
+      "LODR_2015_34": 8
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_154",
+       "citation": "Regulation 62E"
+      },
+      {
+       "id": "LODR_2015_26",
+       "citation": "Regulation 16"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_149",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_28",
+       "citation": "Regulation 16"
+      },
+      {
+       "id": "LODR_2015_53",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_55",
+       "citation": "Regulation 26"
+      },
+      {
+       "id": "LODR_2015_34",
+       "citation": "Regulation 17A"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.31546487678572877
+     },
+     "rr": 0.125,
+     "top_1_provision": false
+    },
+    {
+     "id": "cfo-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_58": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_150",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_396",
+       "citation": "Schedule X, item 59"
+      },
+      {
+       "id": "LODR_2015_244",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "compliance-officer-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_11": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_150",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_355",
+       "citation": "Schedule X, item 18"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_52",
+       "citation": "Regulation 25"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "document-preservation",
+     "ranks_of_relevant": {
+      "LODR_2015_15": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_15",
+       "citation": "Regulation 9"
+      },
+      {
+       "id": "LODR_2015_111",
+       "citation": "Regulation 46"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_189",
+       "citation": "Regulation 70"
+      },
+      {
+       "id": "LODR_2015_188",
+       "citation": "Regulation 69"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "investor-grievances",
+     "ranks_of_relevant": {
+      "LODR_2015_19": 21
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_225",
+       "citation": "Regulation 94"
+      },
+      {
+       "id": "LODR_2015_319",
+       "citation": "Schedule IX, item 108"
+      },
+      {
+       "id": "LODR_2015_201",
+       "citation": "Regulation 82"
+      },
+      {
+       "id": "LODR_2015_116",
+       "citation": "Regulation 51"
+      },
+      {
+       "id": "LODR_2015_445",
+       "citation": "Schedule X, item 108"
+      },
+      {
+       "id": "LODR_2015_203",
+       "citation": "Regulation 84"
+      },
+      {
+       "id": "LODR_2015_20",
+       "citation": "Regulation 14"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "rr": 0.047619047619047616,
+     "top_1_provision": false
+    },
+    {
+     "id": "shareholding-pattern",
+     "ranks_of_relevant": {
+      "LODR_2015_69": 6
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_188",
+       "citation": "Regulation 69"
+      },
+      {
+       "id": "LODR_2015_431",
+       "citation": "Schedule X, item 94"
+      },
+      {
+       "id": "LODR_2015_448",
+       "citation": "Schedule X, item 111"
+      },
+      {
+       "id": "LODR_2015_455",
+       "citation": "Schedule X, item 118"
+      },
+      {
+       "id": "LODR_2015_451",
+       "citation": "Schedule X, item 114"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_372",
+       "citation": "Schedule X, item 35"
+      },
+      {
+       "id": "LODR_2015_94",
+       "citation": "Regulation 38"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.3562071871080222
+     },
+     "rr": 0.16666666666666666,
+     "top_1_provision": false
+    },
+    {
+     "id": "promoter-reclassification-events",
+     "ranks_of_relevant": {
+      "LODR_2015_74": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_73",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_70",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_75",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_71",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_245",
+       "citation": "Schedule III"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "record-date-equity",
+     "ranks_of_relevant": {
+      "LODR_2015_102": 5
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_249",
+       "citation": "Schedule III, item 4"
+      },
+      {
+       "id": "LODR_2015_353",
+       "citation": "Schedule X, item 16"
+      },
+      {
+       "id": "LODR_2015_195",
+       "citation": "Regulation 76"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.38685280723454163,
+      "8": 0.38685280723454163
+     },
+     "rr": 0.2,
+     "top_1_provision": false
+    },
+    {
+     "id": "record-date-debt",
+     "ranks_of_relevant": {
+      "LODR_2015_138": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_133",
+       "citation": "Regulation 57"
+      },
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_22",
+       "citation": "Regulation 15"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "voting-results",
+     "ranks_of_relevant": {
+      "LODR_2015_105": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_190",
+       "citation": "Regulation 71"
+      },
+      {
+       "id": "LODR_2015_105",
+       "citation": "Regulation 44"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_225",
+       "citation": "Regulation 94"
+      },
+      {
+       "id": "LODR_2015_226",
+       "citation": "Regulation 94A"
+      },
+      {
+       "id": "LODR_2015_118",
+       "citation": "Regulation 52"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": false
+    },
+    {
+     "id": "debt-payment-certificate",
+     "ranks_of_relevant": {
+      "LODR_2015_133": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_133",
+       "citation": "Regulation 57"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_131",
+       "citation": "Regulation 56"
+      },
+      {
+       "id": "LODR_2015_129",
+       "citation": "Regulation 54"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_114",
+       "citation": "Regulation 49"
+      },
+      {
+       "id": "LODR_2015_282",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_205",
+       "citation": "Regulation 86"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "hvdle-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_146": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_146",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_28",
+       "citation": "Regulation 16"
+      },
+      {
+       "id": "LODR_2015_433",
+       "citation": "Schedule X, item 96"
+      },
+      {
+       "id": "LODR_2015_147",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_204",
+       "citation": "Regulation 85"
+      },
+      {
+       "id": "LODR_2015_402",
+       "citation": "Schedule X, item 65"
+      },
+      {
+       "id": "LODR_2015_425",
+       "citation": "Schedule X, item 88"
+      },
+      {
+       "id": "LODR_2015_154",
+       "citation": "Regulation 62E"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "security-receipts-events",
+     "ranks_of_relevant": {
+      "LODR_2015_208": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_116",
+       "citation": "Regulation 51"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_286",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_276",
+       "citation": "Schedule III, item 13"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "social-enterprise-events",
+     "ranks_of_relevant": {
+      "LODR_2015_219": 12
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_220",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_221",
+       "citation": "Regulation 91E"
+      },
+      {
+       "id": "LODR_2015_218",
+       "citation": "Regulation 91C"
+      },
+      {
+       "id": "LODR_2015_245",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_116",
+       "citation": "Regulation 51"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "rr": 0.08333333333333333,
+     "top_1_provision": true
+    },
+    {
+     "id": "exchange-penalties",
+     "ranks_of_relevant": {
+      "LODR_2015_231": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_17",
+       "citation": "Regulation 11"
+      },
+      {
+       "id": "LODR_2015_231",
+       "citation": "Regulation 98"
+      },
+      {
+       "id": "LODR_2015_232",
+       "citation": "Regulation 99"
+      },
+      {
+       "id": "LODR_2015_59",
+       "citation": "Regulation 27"
+      },
+      {
+       "id": "LODR_2015_230",
+       "citation": "Regulation 97"
+      },
+      {
+       "id": "LODR_2015_458",
+       "citation": "Schedule X, item 121"
+      },
+      {
+       "id": "LODR_2015_6",
+       "citation": "Regulation 4"
+      },
+      {
+       "id": "LODR_2015_223",
+       "citation": "Regulation 92"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "auditor-resignation",
+     "ranks_of_relevant": {
+      "LODR_2015_252": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_252",
+       "citation": "Schedule III, item 7"
+      },
+      {
+       "id": "LODR_2015_287",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_90",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_128",
+       "citation": "Regulation 53"
+      },
+      {
+       "id": "LODR_2015_301",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_456",
+       "citation": "Schedule X, item 119"
+      },
+      {
+       "id": "LODR_2015_81",
+       "citation": "Regulation 33"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "material-rpt-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_42": 3,
+      "LODR_2015_469": null
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_42",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_160",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_293",
+       "citation": "Schedule V, item 1"
+      },
+      {
+       "id": "LODR_2015_49",
+       "citation": "Regulation 24"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.3065735963827292,
+      "5": 0.3065735963827292,
+      "8": 0.3065735963827292
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": true
+    },
+    {
+     "id": "omnibus-approval",
+     "ranks_of_relevant": {
+      "LODR_2015_45": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_179",
+       "citation": "Regulation 64E"
+      },
+      {
+       "id": "LODR_2015_256",
+       "citation": "Schedule III, item 11"
+      },
+      {
+       "id": "LODR_2015_68",
+       "citation": "Regulation 30A"
+      },
+      {
+       "id": "LODR_2015_321",
+       "citation": "Schedule IX, item 110"
+      },
+      {
+       "id": "LODR_2015_98",
+       "citation": "Regulation 40"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "dividend-policy",
+     "ranks_of_relevant": {
+      "LODR_2015_103": 4
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_372",
+       "citation": "Schedule X, item 35"
+      },
+      {
+       "id": "LODR_2015_374",
+       "citation": "Schedule X, item 37"
+      },
+      {
+       "id": "LODR_2015_103",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_451",
+       "citation": "Schedule X, item 114"
+      },
+      {
+       "id": "LODR_2015_448",
+       "citation": "Schedule X, item 111"
+      },
+      {
+       "id": "LODR_2015_195",
+       "citation": "Regulation 76"
+      },
+      {
+       "id": "LODR_2015_94",
+       "citation": "Regulation 38"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.43067655807339306,
+      "8": 0.43067655807339306
+     },
+     "rr": 0.25,
+     "top_1_provision": false
+    }
+   ]
+  },
+  "hybrid": {
+   "mrr@25": 0.6270196078431373,
+   "top_1_provision_accuracy": 0.52,
+   "recall@1": 0.36,
+   "recall@3": 0.86,
+   "recall@5": 0.94,
+   "recall@8": 0.94,
+   "precision@1": 0.36,
+   "precision@3": 0.29333333333333333,
+   "precision@5": 0.192,
+   "precision@8": 0.12,
+   "ndcg@1": 0.36,
+   "ndcg@3": 0.6678460137179647,
+   "ndcg@5": 0.7005471883302821,
+   "ndcg@8": 0.7005471883302821,
+   "questions": [
+    {
+     "id": "material-event-timeline",
+     "ranks_of_relevant": {
+      "LODR_2015_64": 4
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_68",
+       "citation": "Regulation 30A"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.43067655807339306,
+      "8": 0.43067655807339306
+     },
+     "rr": 0.25,
+     "top_1_provision": true
+    },
+    {
+     "id": "board-meeting-intimation",
+     "ranks_of_relevant": {
+      "LODR_2015_61": 17
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_201",
+       "citation": "Regulation 82"
+      },
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_80",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "rr": 0.058823529411764705,
+     "top_1_provision": false
+    },
+    {
+     "id": "financial-results-deadline",
+     "ranks_of_relevant": {
+      "LODR_2015_80": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_118",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_80",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_78",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_290",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_311",
+       "citation": "Schedule VIII"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "audit-committee-composition",
+     "ranks_of_relevant": {
+      "LODR_2015_35": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      },
+      {
+       "id": "LODR_2015_35",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_240",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_241",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_33",
+       "citation": "Regulation 17"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "risk-committee-meetings",
+     "ranks_of_relevant": {
+      "LODR_2015_39": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_40",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_244",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_31",
+       "citation": "Regulation 17"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "board-meeting-frequency",
+     "ranks_of_relevant": {
+      "LODR_2015_31": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_31",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_156",
+       "citation": "Regulation 62G"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_297",
+       "citation": "Schedule V, item 2"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "maximum-directorships",
+     "ranks_of_relevant": {
+      "LODR_2015_34": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_154",
+       "citation": "Regulation 62E"
+      },
+      {
+       "id": "LODR_2015_34",
+       "citation": "Regulation 17A"
+      },
+      {
+       "id": "LODR_2015_53",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_149",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_52",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_168",
+       "citation": "Regulation 62O"
+      },
+      {
+       "id": "LODR_2015_54",
+       "citation": "Regulation 25"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "cfo-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_58": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_244",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_252",
+       "citation": "Schedule III, item 7"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_150",
+       "citation": "Regulation 62D"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "compliance-officer-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_11": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_167",
+       "citation": "Regulation 62N"
+      },
+      {
+       "id": "LODR_2015_55",
+       "citation": "Regulation 26"
+      },
+      {
+       "id": "LODR_2015_244",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_168",
+       "citation": "Regulation 62O"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "document-preservation",
+     "ranks_of_relevant": {
+      "LODR_2015_15": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_15",
+       "citation": "Regulation 9"
+      },
+      {
+       "id": "LODR_2015_16",
+       "citation": "Regulation 10"
+      },
+      {
+       "id": "LODR_2015_192",
+       "citation": "Regulation 73"
+      },
+      {
+       "id": "LODR_2015_14",
+       "citation": "Regulation 8"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_111",
+       "citation": "Regulation 46"
+      },
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "investor-grievances",
+     "ranks_of_relevant": {
+      "LODR_2015_19": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_445",
+       "citation": "Schedule X, item 108"
+      },
+      {
+       "id": "LODR_2015_20",
+       "citation": "Regulation 14"
+      },
+      {
+       "id": "LODR_2015_19",
+       "citation": "Regulation 13"
+      },
+      {
+       "id": "LODR_2015_202",
+       "citation": "Regulation 83"
+      },
+      {
+       "id": "LODR_2015_229",
+       "citation": "Regulation 96"
+      },
+      {
+       "id": "LODR_2015_186",
+       "citation": "Regulation 67"
+      },
+      {
+       "id": "LODR_2015_225",
+       "citation": "Regulation 94"
+      },
+      {
+       "id": "LODR_2015_319",
+       "citation": "Schedule IX, item 108"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": false
+    },
+    {
+     "id": "shareholding-pattern",
+     "ranks_of_relevant": {
+      "LODR_2015_69": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_188",
+       "citation": "Regulation 69"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_187",
+       "citation": "Regulation 68"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_70",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_431",
+       "citation": "Schedule X, item 94"
+      },
+      {
+       "id": "LODR_2015_448",
+       "citation": "Schedule X, item 111"
+      },
+      {
+       "id": "LODR_2015_455",
+       "citation": "Schedule X, item 118"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "promoter-reclassification-events",
+     "ranks_of_relevant": {
+      "LODR_2015_74": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_73",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_71",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_70",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "record-date-equity",
+     "ranks_of_relevant": {
+      "LODR_2015_102": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_103",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "record-date-debt",
+     "ranks_of_relevant": {
+      "LODR_2015_138": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_129",
+       "citation": "Regulation 54"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "voting-results",
+     "ranks_of_relevant": {
+      "LODR_2015_105": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_105",
+       "citation": "Regulation 44"
+      },
+      {
+       "id": "LODR_2015_118",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_299",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_77",
+       "citation": "Regulation 32"
+      },
+      {
+       "id": "LODR_2015_83",
+       "citation": "Regulation 34"
+      },
+      {
+       "id": "LODR_2015_7",
+       "citation": "Regulation 4"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "debt-payment-certificate",
+     "ranks_of_relevant": {
+      "LODR_2015_133": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_133",
+       "citation": "Regulation 57"
+      },
+      {
+       "id": "LODR_2015_131",
+       "citation": "Regulation 56"
+      },
+      {
+       "id": "LODR_2015_114",
+       "citation": "Regulation 49"
+      },
+      {
+       "id": "LODR_2015_328",
+       "citation": "Schedule IX, item 16A"
+      },
+      {
+       "id": "LODR_2015_205",
+       "citation": "Regulation 86"
+      },
+      {
+       "id": "LODR_2015_174",
+       "citation": "Regulation 64A"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "hvdle-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_146": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_146",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_147",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_28",
+       "citation": "Regulation 16"
+      },
+      {
+       "id": "LODR_2015_154",
+       "citation": "Regulation 62E"
+      },
+      {
+       "id": "LODR_2015_22",
+       "citation": "Regulation 15"
+      },
+      {
+       "id": "LODR_2015_173",
+       "citation": "Regulation 64"
+      },
+      {
+       "id": "LODR_2015_200",
+       "citation": "Regulation 81"
+      },
+      {
+       "id": "LODR_2015_199",
+       "citation": "Regulation 80"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "security-receipts-events",
+     "ranks_of_relevant": {
+      "LODR_2015_208": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_116",
+       "citation": "Regulation 51"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_286",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "social-enterprise-events",
+     "ranks_of_relevant": {
+      "LODR_2015_219": 5
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_220",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_221",
+       "citation": "Regulation 91E"
+      },
+      {
+       "id": "LODR_2015_218",
+       "citation": "Regulation 91C"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_219",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_217",
+       "citation": "Regulation 91B"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.38685280723454163,
+      "8": 0.38685280723454163
+     },
+     "rr": 0.2,
+     "top_1_provision": true
+    },
+    {
+     "id": "exchange-penalties",
+     "ranks_of_relevant": {
+      "LODR_2015_231": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_230",
+       "citation": "Regulation 97"
+      },
+      {
+       "id": "LODR_2015_231",
+       "citation": "Regulation 98"
+      },
+      {
+       "id": "LODR_2015_232",
+       "citation": "Regulation 99"
+      },
+      {
+       "id": "LODR_2015_260",
+       "citation": "Schedule III, item 19"
+      },
+      {
+       "id": "LODR_2015_6",
+       "citation": "Regulation 4"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_175",
+       "citation": "Regulation 64B"
+      },
+      {
+       "id": "LODR_2015_17",
+       "citation": "Regulation 11"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "auditor-resignation",
+     "ranks_of_relevant": {
+      "LODR_2015_252": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_252",
+       "citation": "Schedule III, item 7"
+      },
+      {
+       "id": "LODR_2015_287",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_90",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_297",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_239",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_279",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_288",
+       "citation": "Schedule IV"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "material-rpt-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_42": 2,
+      "LODR_2015_469": 14
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_42",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_161",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_160",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_63",
+       "citation": "Regulation 30"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.38685280723454163,
+      "5": 0.38685280723454163,
+      "8": 0.38685280723454163
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "omnibus-approval",
+     "ranks_of_relevant": {
+      "LODR_2015_45": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_161",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_160",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_42",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_68",
+       "citation": "Regulation 30A"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "dividend-policy",
+     "ranks_of_relevant": {
+      "LODR_2015_103": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_372",
+       "citation": "Schedule X, item 35"
+      },
+      {
+       "id": "LODR_2015_103",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_106",
+       "citation": "Regulation 44"
+      },
+      {
+       "id": "LODR_2015_100",
+       "citation": "Regulation 41"
+      },
+      {
+       "id": "LODR_2015_114",
+       "citation": "Regulation 49"
+      },
+      {
+       "id": "LODR_2015_139",
+       "citation": "Regulation 61"
+      },
+      {
+       "id": "LODR_2015_374",
+       "citation": "Schedule X, item 37"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": false
+    }
+   ]
+  },
+  "dense_windowed": {
+   "mrr@25": 0.6487777777777778,
+   "top_1_provision_accuracy": 0.6,
+   "recall@1": 0.42,
+   "recall@3": 0.78,
+   "recall@5": 0.9,
+   "recall@8": 0.94,
+   "precision@1": 0.44,
+   "precision@3": 0.26666666666666666,
+   "precision@5": 0.184,
+   "precision@8": 0.12,
+   "ndcg@1": 0.44,
+   "ndcg@3": 0.6464234088534847,
+   "ndcg@5": 0.6945986957551838,
+   "ndcg@8": 0.707217290826613,
+   "questions": [
+    {
+     "id": "material-event-timeline",
+     "ranks_of_relevant": {
+      "LODR_2015_64": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_245",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_6",
+       "citation": "Regulation 4"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "board-meeting-intimation",
+     "ranks_of_relevant": {
+      "LODR_2015_61": 9
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_201",
+       "citation": "Regulation 82"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_311",
+       "citation": "Schedule VIII"
+      },
+      {
+       "id": "LODR_2015_218",
+       "citation": "Regulation 91C"
+      },
+      {
+       "id": "LODR_2015_190",
+       "citation": "Regulation 71"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.0
+     },
+     "rr": 0.1111111111111111,
+     "top_1_provision": false
+    },
+    {
+     "id": "financial-results-deadline",
+     "ranks_of_relevant": {
+      "LODR_2015_80": 8
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_78",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_201",
+       "citation": "Regulation 82"
+      },
+      {
+       "id": "LODR_2015_190",
+       "citation": "Regulation 71"
+      },
+      {
+       "id": "LODR_2015_189",
+       "citation": "Regulation 70"
+      },
+      {
+       "id": "LODR_2015_118",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_80",
+       "citation": "Regulation 33"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.31546487678572877
+     },
+     "rr": 0.125,
+     "top_1_provision": false
+    },
+    {
+     "id": "audit-committee-composition",
+     "ranks_of_relevant": {
+      "LODR_2015_35": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_35",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      },
+      {
+       "id": "LODR_2015_168",
+       "citation": "Regulation 62O"
+      },
+      {
+       "id": "LODR_2015_241",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_287",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_244",
+       "citation": "Schedule II"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "risk-committee-meetings",
+     "ranks_of_relevant": {
+      "LODR_2015_39": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_38",
+       "citation": "Regulation 20"
+      },
+      {
+       "id": "LODR_2015_242",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_40",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "board-meeting-frequency",
+     "ranks_of_relevant": {
+      "LODR_2015_31": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_31",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_33",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_38",
+       "citation": "Regulation 20"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_297",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_37",
+       "citation": "Regulation 19"
+      },
+      {
+       "id": "LODR_2015_156",
+       "citation": "Regulation 62G"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "maximum-directorships",
+     "ranks_of_relevant": {
+      "LODR_2015_34": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_154",
+       "citation": "Regulation 62E"
+      },
+      {
+       "id": "LODR_2015_34",
+       "citation": "Regulation 17A"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_26",
+       "citation": "Regulation 16"
+      },
+      {
+       "id": "LODR_2015_53",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_55",
+       "citation": "Regulation 26"
+      },
+      {
+       "id": "LODR_2015_149",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_168",
+       "citation": "Regulation 62O"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "cfo-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_58": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_26",
+       "citation": "Regulation 16"
+      },
+      {
+       "id": "LODR_2015_150",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_51",
+       "citation": "Regulation 24A"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "compliance-officer-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_11": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_150",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_5",
+       "citation": "Regulation 3"
+      },
+      {
+       "id": "LODR_2015_355",
+       "citation": "Schedule X, item 18"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "document-preservation",
+     "ranks_of_relevant": {
+      "LODR_2015_15": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_15",
+       "citation": "Regulation 9"
+      },
+      {
+       "id": "LODR_2015_111",
+       "citation": "Regulation 46"
+      },
+      {
+       "id": "LODR_2015_110",
+       "citation": "Regulation 46"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_5",
+       "citation": "Regulation 3"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_6",
+       "citation": "Regulation 4"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "investor-grievances",
+     "ranks_of_relevant": {
+      "LODR_2015_19": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_19",
+       "citation": "Regulation 13"
+      },
+      {
+       "id": "LODR_2015_311",
+       "citation": "Schedule VIII"
+      },
+      {
+       "id": "LODR_2015_201",
+       "citation": "Regulation 82"
+      },
+      {
+       "id": "LODR_2015_128",
+       "citation": "Regulation 53"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_319",
+       "citation": "Schedule IX, item 108"
+      },
+      {
+       "id": "LODR_2015_226",
+       "citation": "Regulation 94A"
+      },
+      {
+       "id": "LODR_2015_137",
+       "citation": "Regulation 59A"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "shareholding-pattern",
+     "ranks_of_relevant": {
+      "LODR_2015_69": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_188",
+       "citation": "Regulation 69"
+      },
+      {
+       "id": "LODR_2015_431",
+       "citation": "Schedule X, item 94"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_448",
+       "citation": "Schedule X, item 111"
+      },
+      {
+       "id": "LODR_2015_455",
+       "citation": "Schedule X, item 118"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_451",
+       "citation": "Schedule X, item 114"
+      },
+      {
+       "id": "LODR_2015_218",
+       "citation": "Regulation 91C"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": false
+    },
+    {
+     "id": "promoter-reclassification-events",
+     "ranks_of_relevant": {
+      "LODR_2015_74": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_73",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_71",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_70",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_75",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "record-date-equity",
+     "ranks_of_relevant": {
+      "LODR_2015_102": 5
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_289",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_103",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.38685280723454163,
+      "8": 0.38685280723454163
+     },
+     "rr": 0.2,
+     "top_1_provision": false
+    },
+    {
+     "id": "record-date-debt",
+     "ranks_of_relevant": {
+      "LODR_2015_138": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_127",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_144",
+       "citation": "Regulation 62A"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_133",
+       "citation": "Regulation 57"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "voting-results",
+     "ranks_of_relevant": {
+      "LODR_2015_105": 4
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_106",
+       "citation": "Regulation 44"
+      },
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_190",
+       "citation": "Regulation 71"
+      },
+      {
+       "id": "LODR_2015_105",
+       "citation": "Regulation 44"
+      },
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_57",
+       "citation": "Regulation 26"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.43067655807339306,
+      "8": 0.43067655807339306
+     },
+     "rr": 0.25,
+     "top_1_provision": true
+    },
+    {
+     "id": "debt-payment-certificate",
+     "ranks_of_relevant": {
+      "LODR_2015_133": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_133",
+       "citation": "Regulation 57"
+      },
+      {
+       "id": "LODR_2015_277",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_131",
+       "citation": "Regulation 56"
+      },
+      {
+       "id": "LODR_2015_127",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_177",
+       "citation": "Regulation 64C"
+      },
+      {
+       "id": "LODR_2015_114",
+       "citation": "Regulation 49"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "hvdle-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_146": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_22",
+       "citation": "Regulation 15"
+      },
+      {
+       "id": "LODR_2015_146",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_144",
+       "citation": "Regulation 62A"
+      },
+      {
+       "id": "LODR_2015_433",
+       "citation": "Schedule X, item 96"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_204",
+       "citation": "Regulation 85"
+      },
+      {
+       "id": "LODR_2015_402",
+       "citation": "Schedule X, item 65"
+      },
+      {
+       "id": "LODR_2015_54",
+       "citation": "Regulation 25"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "security-receipts-events",
+     "ranks_of_relevant": {
+      "LODR_2015_208": 5
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_285",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_116",
+       "citation": "Regulation 51"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_286",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.38685280723454163,
+      "8": 0.38685280723454163
+     },
+     "rr": 0.2,
+     "top_1_provision": false
+    },
+    {
+     "id": "social-enterprise-events",
+     "ranks_of_relevant": {
+      "LODR_2015_219": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_219",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_220",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_218",
+       "citation": "Regulation 91C"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_221",
+       "citation": "Regulation 91E"
+      },
+      {
+       "id": "LODR_2015_245",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "exchange-penalties",
+     "ranks_of_relevant": {
+      "LODR_2015_231": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_17",
+       "citation": "Regulation 11"
+      },
+      {
+       "id": "LODR_2015_231",
+       "citation": "Regulation 98"
+      },
+      {
+       "id": "LODR_2015_232",
+       "citation": "Regulation 99"
+      },
+      {
+       "id": "LODR_2015_282",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_214",
+       "citation": "Regulation 90"
+      },
+      {
+       "id": "LODR_2015_59",
+       "citation": "Regulation 27"
+      },
+      {
+       "id": "LODR_2015_230",
+       "citation": "Regulation 97"
+      },
+      {
+       "id": "LODR_2015_175",
+       "citation": "Regulation 64B"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "auditor-resignation",
+     "ranks_of_relevant": {
+      "LODR_2015_252": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_279",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_252",
+       "citation": "Schedule III, item 7"
+      },
+      {
+       "id": "LODR_2015_297",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_51",
+       "citation": "Regulation 24A"
+      },
+      {
+       "id": "LODR_2015_90",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_290",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_287",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_240",
+       "citation": "Schedule II"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "material-rpt-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_42": 1,
+      "LODR_2015_469": 19
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_42",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_3",
+       "citation": "Regulation 2"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_170",
+       "citation": "Regulation 62Q"
+      },
+      {
+       "id": "LODR_2015_160",
+       "citation": "Regulation 62K"
+      }
+     ],
+     "recall": {
+      "1": 0.5,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 0.6131471927654584,
+      "5": 0.6131471927654584,
+      "8": 0.6131471927654584
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "omnibus-approval",
+     "ranks_of_relevant": {
+      "LODR_2015_45": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_161",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_179",
+       "citation": "Regulation 64E"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_42",
+       "citation": "Regulation 23"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "dividend-policy",
+     "ranks_of_relevant": {
+      "LODR_2015_103": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_103",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_110",
+       "citation": "Regulation 46"
+      },
+      {
+       "id": "LODR_2015_372",
+       "citation": "Schedule X, item 35"
+      },
+      {
+       "id": "LODR_2015_289",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_282",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_374",
+       "citation": "Schedule X, item 37"
+      },
+      {
+       "id": "LODR_2015_242",
+       "citation": "Schedule II"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    }
+   ]
+  },
+  "hybrid_windowed": {
+   "mrr@25": 0.7246666666666667,
+   "top_1_provision_accuracy": 0.6,
+   "recall@1": 0.5,
+   "recall@3": 0.9,
+   "recall@5": 0.98,
+   "recall@8": 0.98,
+   "precision@1": 0.52,
+   "precision@3": 0.30666666666666664,
+   "precision@5": 0.2,
+   "precision@8": 0.125,
+   "ndcg@1": 0.52,
+   "ndcg@3": 0.7464234088534848,
+   "ndcg@5": 0.7791245834658022,
+   "ndcg@8": 0.7791245834658022,
+   "questions": [
+    {
+     "id": "material-event-timeline",
+     "ranks_of_relevant": {
+      "LODR_2015_64": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_289",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": true
+    },
+    {
+     "id": "board-meeting-intimation",
+     "ranks_of_relevant": {
+      "LODR_2015_61": 5
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_201",
+       "citation": "Regulation 82"
+      },
+      {
+       "id": "LODR_2015_61",
+       "citation": "Regulation 29"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_110",
+       "citation": "Regulation 46"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.38685280723454163,
+      "8": 0.38685280723454163
+     },
+     "rr": 0.2,
+     "top_1_provision": false
+    },
+    {
+     "id": "financial-results-deadline",
+     "ranks_of_relevant": {
+      "LODR_2015_80": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_80",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_78",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_118",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_81",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_311",
+       "citation": "Schedule VIII"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": false
+    },
+    {
+     "id": "audit-committee-composition",
+     "ranks_of_relevant": {
+      "LODR_2015_35": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_35",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_241",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_240",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_239",
+       "citation": "Schedule II"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "risk-committee-meetings",
+     "ranks_of_relevant": {
+      "LODR_2015_39": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_242",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_38",
+       "citation": "Regulation 20"
+      },
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      },
+      {
+       "id": "LODR_2015_40",
+       "citation": "Regulation 21"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "board-meeting-frequency",
+     "ranks_of_relevant": {
+      "LODR_2015_31": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_31",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_156",
+       "citation": "Regulation 62G"
+      },
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_38",
+       "citation": "Regulation 20"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_37",
+       "citation": "Regulation 19"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "maximum-directorships",
+     "ranks_of_relevant": {
+      "LODR_2015_34": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_34",
+       "citation": "Regulation 17A"
+      },
+      {
+       "id": "LODR_2015_154",
+       "citation": "Regulation 62E"
+      },
+      {
+       "id": "LODR_2015_53",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_149",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_52",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_168",
+       "citation": "Regulation 62O"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "cfo-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_58": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_51",
+       "citation": "Regulation 24A"
+      },
+      {
+       "id": "LODR_2015_252",
+       "citation": "Schedule III, item 7"
+      },
+      {
+       "id": "LODR_2015_244",
+       "citation": "Schedule II"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "compliance-officer-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_11": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_149",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_13",
+       "citation": "Regulation 7"
+      },
+      {
+       "id": "LODR_2015_55",
+       "citation": "Regulation 26"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "document-preservation",
+     "ranks_of_relevant": {
+      "LODR_2015_15": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_15",
+       "citation": "Regulation 9"
+      },
+      {
+       "id": "LODR_2015_6",
+       "citation": "Regulation 4"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_16",
+       "citation": "Regulation 10"
+      },
+      {
+       "id": "LODR_2015_304",
+       "citation": "Schedule VII"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_89",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_111",
+       "citation": "Regulation 46"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "investor-grievances",
+     "ranks_of_relevant": {
+      "LODR_2015_19": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_19",
+       "citation": "Regulation 13"
+      },
+      {
+       "id": "LODR_2015_445",
+       "citation": "Schedule X, item 108"
+      },
+      {
+       "id": "LODR_2015_229",
+       "citation": "Regulation 96"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_186",
+       "citation": "Regulation 67"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_311",
+       "citation": "Schedule VIII"
+      },
+      {
+       "id": "LODR_2015_287",
+       "citation": "Schedule IV"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "shareholding-pattern",
+     "ranks_of_relevant": {
+      "LODR_2015_69": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_188",
+       "citation": "Regulation 69"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_187",
+       "citation": "Regulation 68"
+      },
+      {
+       "id": "LODR_2015_70",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_431",
+       "citation": "Schedule X, item 94"
+      },
+      {
+       "id": "LODR_2015_448",
+       "citation": "Schedule X, item 111"
+      },
+      {
+       "id": "LODR_2015_71",
+       "citation": "Regulation 31A"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "promoter-reclassification-events",
+     "ranks_of_relevant": {
+      "LODR_2015_74": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_73",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_71",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_70",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "record-date-equity",
+     "ranks_of_relevant": {
+      "LODR_2015_102": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_103",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "record-date-debt",
+     "ranks_of_relevant": {
+      "LODR_2015_138": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "voting-results",
+     "ranks_of_relevant": {
+      "LODR_2015_105": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_105",
+       "citation": "Regulation 44"
+      },
+      {
+       "id": "LODR_2015_57",
+       "citation": "Regulation 26"
+      },
+      {
+       "id": "LODR_2015_118",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "debt-payment-certificate",
+     "ranks_of_relevant": {
+      "LODR_2015_133": 4
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_277",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_177",
+       "citation": "Regulation 64C"
+      },
+      {
+       "id": "LODR_2015_133",
+       "citation": "Regulation 57"
+      },
+      {
+       "id": "LODR_2015_114",
+       "citation": "Regulation 49"
+      },
+      {
+       "id": "LODR_2015_131",
+       "citation": "Regulation 56"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_328",
+       "citation": "Schedule IX, item 16A"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.43067655807339306,
+      "8": 0.43067655807339306
+     },
+     "rr": 0.25,
+     "top_1_provision": false
+    },
+    {
+     "id": "hvdle-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_146": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_146",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_22",
+       "citation": "Regulation 15"
+      },
+      {
+       "id": "LODR_2015_144",
+       "citation": "Regulation 62A"
+      },
+      {
+       "id": "LODR_2015_154",
+       "citation": "Regulation 62E"
+      },
+      {
+       "id": "LODR_2015_54",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_147",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "security-receipts-events",
+     "ranks_of_relevant": {
+      "LODR_2015_208": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_285",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_116",
+       "citation": "Regulation 51"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_286",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "social-enterprise-events",
+     "ranks_of_relevant": {
+      "LODR_2015_219": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_219",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_220",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_221",
+       "citation": "Regulation 91E"
+      },
+      {
+       "id": "LODR_2015_218",
+       "citation": "Regulation 91C"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_217",
+       "citation": "Regulation 91B"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "exchange-penalties",
+     "ranks_of_relevant": {
+      "LODR_2015_231": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_175",
+       "citation": "Regulation 64B"
+      },
+      {
+       "id": "LODR_2015_231",
+       "citation": "Regulation 98"
+      },
+      {
+       "id": "LODR_2015_230",
+       "citation": "Regulation 97"
+      },
+      {
+       "id": "LODR_2015_232",
+       "citation": "Regulation 99"
+      },
+      {
+       "id": "LODR_2015_6",
+       "citation": "Regulation 4"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_17",
+       "citation": "Regulation 11"
+      },
+      {
+       "id": "LODR_2015_174",
+       "citation": "Regulation 64A"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "auditor-resignation",
+     "ranks_of_relevant": {
+      "LODR_2015_252": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_252",
+       "citation": "Schedule III, item 7"
+      },
+      {
+       "id": "LODR_2015_279",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_297",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_51",
+       "citation": "Regulation 24A"
+      },
+      {
+       "id": "LODR_2015_287",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_90",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_239",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "material-rpt-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_42": 1,
+      "LODR_2015_469": 10
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_42",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_3",
+       "citation": "Regulation 2"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_161",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_160",
+       "citation": "Regulation 62K"
+      }
+     ],
+     "recall": {
+      "1": 0.5,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 0.6131471927654584,
+      "5": 0.6131471927654584,
+      "8": 0.6131471927654584
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "omnibus-approval",
+     "ranks_of_relevant": {
+      "LODR_2015_45": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_161",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_42",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_68",
+       "citation": "Regulation 30A"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "dividend-policy",
+     "ranks_of_relevant": {
+      "LODR_2015_103": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_103",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_372",
+       "citation": "Schedule X, item 35"
+      },
+      {
+       "id": "LODR_2015_289",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_110",
+       "citation": "Regulation 46"
+      },
+      {
+       "id": "LODR_2015_282",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_125",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_106",
+       "citation": "Regulation 44"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    }
+   ]
+  },
+  "hybrid_reranked": {
+   "mrr@25": 0.7640476190476191,
+   "top_1_provision_accuracy": 0.68,
+   "recall@1": 0.58,
+   "recall@3": 0.9,
+   "recall@5": 0.9,
+   "recall@8": 0.98,
+   "precision@1": 0.6,
+   "precision@3": 0.30666666666666664,
+   "precision@5": 0.184,
+   "precision@8": 0.125,
+   "ndcg@1": 0.6,
+   "ndcg@3": 0.7811862187106264,
+   "ndcg@5": 0.7811862187106264,
+   "ndcg@8": 0.8071381471153889,
+   "questions": [
+    {
+     "id": "material-event-timeline",
+     "ranks_of_relevant": {
+      "LODR_2015_64": 7
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_187",
+       "citation": "Regulation 68"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_245",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_176",
+       "citation": "Regulation 64C"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.3333333333333333
+     },
+     "rr": 0.14285714285714285,
+     "top_1_provision": false
+    },
+    {
+     "id": "board-meeting-intimation",
+     "ranks_of_relevant": {
+      "LODR_2015_61": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_61",
+       "citation": "Regulation 29"
+      },
+      {
+       "id": "LODR_2015_201",
+       "citation": "Regulation 82"
+      },
+      {
+       "id": "LODR_2015_80",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "financial-results-deadline",
+     "ranks_of_relevant": {
+      "LODR_2015_80": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_80",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_188",
+       "citation": "Regulation 69"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_311",
+       "citation": "Schedule VIII"
+      },
+      {
+       "id": "LODR_2015_127",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_119",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "audit-committee-composition",
+     "ranks_of_relevant": {
+      "LODR_2015_35": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_35",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      },
+      {
+       "id": "LODR_2015_241",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_244",
+       "citation": "Schedule II"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "risk-committee-meetings",
+     "ranks_of_relevant": {
+      "LODR_2015_39": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      },
+      {
+       "id": "LODR_2015_31",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_155",
+       "citation": "Regulation 62F"
+      },
+      {
+       "id": "LODR_2015_38",
+       "citation": "Regulation 20"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "board-meeting-frequency",
+     "ranks_of_relevant": {
+      "LODR_2015_31": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_31",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_39",
+       "citation": "Regulation 21"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_36",
+       "citation": "Regulation 18"
+      },
+      {
+       "id": "LODR_2015_37",
+       "citation": "Regulation 19"
+      },
+      {
+       "id": "LODR_2015_157",
+       "citation": "Regulation 62H"
+      },
+      {
+       "id": "LODR_2015_158",
+       "citation": "Regulation 62I"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "maximum-directorships",
+     "ranks_of_relevant": {
+      "LODR_2015_34": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_154",
+       "citation": "Regulation 62E"
+      },
+      {
+       "id": "LODR_2015_34",
+       "citation": "Regulation 17A"
+      },
+      {
+       "id": "LODR_2015_53",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_30",
+       "citation": "Regulation 17"
+      },
+      {
+       "id": "LODR_2015_52",
+       "citation": "Regulation 25"
+      },
+      {
+       "id": "LODR_2015_49",
+       "citation": "Regulation 24"
+      },
+      {
+       "id": "LODR_2015_149",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_168",
+       "citation": "Regulation 62O"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "cfo-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_58": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_252",
+       "citation": "Schedule III, item 7"
+      },
+      {
+       "id": "LODR_2015_238",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_244",
+       "citation": "Schedule II"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "compliance-officer-vacancy",
+     "ranks_of_relevant": {
+      "LODR_2015_11": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_11",
+       "citation": "Regulation 6"
+      },
+      {
+       "id": "LODR_2015_169",
+       "citation": "Regulation 62P"
+      },
+      {
+       "id": "LODR_2015_58",
+       "citation": "Regulation 26A"
+      },
+      {
+       "id": "LODR_2015_151",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_13",
+       "citation": "Regulation 7"
+      },
+      {
+       "id": "LODR_2015_355",
+       "citation": "Schedule X, item 18"
+      },
+      {
+       "id": "LODR_2015_152",
+       "citation": "Regulation 62D"
+      },
+      {
+       "id": "LODR_2015_150",
+       "citation": "Regulation 62D"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "document-preservation",
+     "ranks_of_relevant": {
+      "LODR_2015_15": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_15",
+       "citation": "Regulation 9"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_111",
+       "citation": "Regulation 46"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_143",
+       "citation": "Regulation 62"
+      },
+      {
+       "id": "LODR_2015_188",
+       "citation": "Regulation 69"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "investor-grievances",
+     "ranks_of_relevant": {
+      "LODR_2015_19": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_19",
+       "citation": "Regulation 13"
+      },
+      {
+       "id": "LODR_2015_445",
+       "citation": "Schedule X, item 108"
+      },
+      {
+       "id": "LODR_2015_20",
+       "citation": "Regulation 14"
+      },
+      {
+       "id": "LODR_2015_229",
+       "citation": "Regulation 96"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_140",
+       "citation": "Regulation 61A"
+      },
+      {
+       "id": "LODR_2015_298",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_186",
+       "citation": "Regulation 67"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "shareholding-pattern",
+     "ranks_of_relevant": {
+      "LODR_2015_69": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_188",
+       "citation": "Regulation 69"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_70",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_187",
+       "citation": "Regulation 68"
+      },
+      {
+       "id": "LODR_2015_93",
+       "citation": "Regulation 37"
+      },
+      {
+       "id": "LODR_2015_16",
+       "citation": "Regulation 10"
+      },
+      {
+       "id": "LODR_2015_137",
+       "citation": "Regulation 59A"
+      },
+      {
+       "id": "LODR_2015_431",
+       "citation": "Schedule X, item 94"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "promoter-reclassification-events",
+     "ranks_of_relevant": {
+      "LODR_2015_74": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_73",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_72",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_71",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_69",
+       "citation": "Regulation 31"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_70",
+       "citation": "Regulation 31A"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "record-date-equity",
+     "ranks_of_relevant": {
+      "LODR_2015_102": 3
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_102",
+       "citation": "Regulation 42"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_353",
+       "citation": "Schedule X, item 16"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "rr": 0.3333333333333333,
+     "top_1_provision": false
+    },
+    {
+     "id": "record-date-debt",
+     "ranks_of_relevant": {
+      "LODR_2015_138": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_138",
+       "citation": "Regulation 60"
+      },
+      {
+       "id": "LODR_2015_178",
+       "citation": "Regulation 64D"
+      },
+      {
+       "id": "LODR_2015_197",
+       "citation": "Regulation 78"
+      },
+      {
+       "id": "LODR_2015_179",
+       "citation": "Regulation 64E"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_177",
+       "citation": "Regulation 64C"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "voting-results",
+     "ranks_of_relevant": {
+      "LODR_2015_105": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_105",
+       "citation": "Regulation 44"
+      },
+      {
+       "id": "LODR_2015_83",
+       "citation": "Regulation 34"
+      },
+      {
+       "id": "LODR_2015_77",
+       "citation": "Regulation 32"
+      },
+      {
+       "id": "LODR_2015_299",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_79",
+       "citation": "Regulation 33"
+      },
+      {
+       "id": "LODR_2015_117",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_74",
+       "citation": "Regulation 31A"
+      },
+      {
+       "id": "LODR_2015_190",
+       "citation": "Regulation 71"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "debt-payment-certificate",
+     "ranks_of_relevant": {
+      "LODR_2015_133": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_133",
+       "citation": "Regulation 57"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_114",
+       "citation": "Regulation 49"
+      },
+      {
+       "id": "LODR_2015_129",
+       "citation": "Regulation 54"
+      },
+      {
+       "id": "LODR_2015_279",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_115",
+       "citation": "Regulation 50"
+      },
+      {
+       "id": "LODR_2015_126",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_278",
+       "citation": "Schedule III"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "hvdle-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_146": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_146",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_147",
+       "citation": "Regulation 62C"
+      },
+      {
+       "id": "LODR_2015_22",
+       "citation": "Regulation 15"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_173",
+       "citation": "Regulation 64"
+      },
+      {
+       "id": "LODR_2015_174",
+       "citation": "Regulation 64A"
+      },
+      {
+       "id": "LODR_2015_144",
+       "citation": "Regulation 62A"
+      },
+      {
+       "id": "LODR_2015_114",
+       "citation": "Regulation 49"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "security-receipts-events",
+     "ranks_of_relevant": {
+      "LODR_2015_208": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_116",
+       "citation": "Regulation 51"
+      },
+      {
+       "id": "LODR_2015_206",
+       "citation": "Regulation 87"
+      },
+      {
+       "id": "LODR_2015_211",
+       "citation": "Regulation 87E"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "social-enterprise-events",
+     "ranks_of_relevant": {
+      "LODR_2015_219": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_220",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_219",
+       "citation": "Regulation 91D"
+      },
+      {
+       "id": "LODR_2015_67",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_65",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_221",
+       "citation": "Regulation 91E"
+      },
+      {
+       "id": "LODR_2015_62",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_64",
+       "citation": "Regulation 30"
+      },
+      {
+       "id": "LODR_2015_208",
+       "citation": "Regulation 87B"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "exchange-penalties",
+     "ranks_of_relevant": {
+      "LODR_2015_231": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_232",
+       "citation": "Regulation 99"
+      },
+      {
+       "id": "LODR_2015_231",
+       "citation": "Regulation 98"
+      },
+      {
+       "id": "LODR_2015_175",
+       "citation": "Regulation 64B"
+      },
+      {
+       "id": "LODR_2015_230",
+       "citation": "Regulation 97"
+      },
+      {
+       "id": "LODR_2015_17",
+       "citation": "Regulation 11"
+      },
+      {
+       "id": "LODR_2015_284",
+       "citation": "Schedule III"
+      },
+      {
+       "id": "LODR_2015_262",
+       "citation": "Schedule III, item 20"
+      },
+      {
+       "id": "LODR_2015_260",
+       "citation": "Schedule III, item 19"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": false
+    },
+    {
+     "id": "auditor-resignation",
+     "ranks_of_relevant": {
+      "LODR_2015_252": 1
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_252",
+       "citation": "Schedule III, item 7"
+      },
+      {
+       "id": "LODR_2015_287",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_301",
+       "citation": "Schedule V, item 2"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_288",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_239",
+       "citation": "Schedule II"
+      },
+      {
+       "id": "LODR_2015_90",
+       "citation": "Regulation 36"
+      },
+      {
+       "id": "LODR_2015_241",
+       "citation": "Schedule II"
+      }
+     ],
+     "recall": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "material-rpt-threshold",
+     "ranks_of_relevant": {
+      "LODR_2015_42": 1,
+      "LODR_2015_469": 18
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_42",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_160",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_161",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_300",
+       "citation": "Schedule V, item 2"
+      }
+     ],
+     "recall": {
+      "1": 0.5,
+      "3": 0.5,
+      "5": 0.5,
+      "8": 0.5
+     },
+     "precision": {
+      "1": 1.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 1.0,
+      "3": 0.6131471927654584,
+      "5": 0.6131471927654584,
+      "8": 0.6131471927654584
+     },
+     "rr": 1.0,
+     "top_1_provision": true
+    },
+    {
+     "id": "omnibus-approval",
+     "ranks_of_relevant": {
+      "LODR_2015_45": 2
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_46",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_45",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_44",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_48",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_42",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_43",
+       "citation": "Regulation 23"
+      },
+      {
+       "id": "LODR_2015_161",
+       "citation": "Regulation 62K"
+      },
+      {
+       "id": "LODR_2015_101",
+       "citation": "Regulation 41"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 1.0,
+      "5": 1.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.3333333333333333,
+      "5": 0.2,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.6309297535714575,
+      "5": 0.6309297535714575,
+      "8": 0.6309297535714575
+     },
+     "rr": 0.5,
+     "top_1_provision": true
+    },
+    {
+     "id": "dividend-policy",
+     "ranks_of_relevant": {
+      "LODR_2015_103": 8
+     },
+     "top_8": [
+      {
+       "id": "LODR_2015_104",
+       "citation": "Regulation 43"
+      },
+      {
+       "id": "LODR_2015_139",
+       "citation": "Regulation 61"
+      },
+      {
+       "id": "LODR_2015_106",
+       "citation": "Regulation 44"
+      },
+      {
+       "id": "LODR_2015_135",
+       "citation": "Regulation 58"
+      },
+      {
+       "id": "LODR_2015_289",
+       "citation": "Schedule IV"
+      },
+      {
+       "id": "LODR_2015_379",
+       "citation": "Schedule X, item 42"
+      },
+      {
+       "id": "LODR_2015_125",
+       "citation": "Regulation 52"
+      },
+      {
+       "id": "LODR_2015_103",
+       "citation": "Regulation 43"
+      }
+     ],
+     "recall": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 1.0
+     },
+     "precision": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.125
+     },
+     "ndcg": {
+      "1": 0.0,
+      "3": 0.0,
+      "5": 0.0,
+      "8": 0.31546487678572877
+     },
+     "rr": 0.125,
+     "top_1_provision": false
+    }
+   ]
+  }
+ }
+}
