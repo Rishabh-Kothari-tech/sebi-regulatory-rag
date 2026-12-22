@@ -36,7 +36,7 @@ def print_sources(sources) -> None:
     for number, source in enumerate(sources, 1):
         chunk = source.chunk
         print(
-            f"[Source {number}] {chunk.section} | Pages {chunk.page_start}-{chunk.page_end} "
+            f"[Source {number}] {chunk.citation} | Pages {chunk.page_start}-{chunk.page_end} "
             f"| {chunk.id} | RRF {source.score:.5f}"
         )
 

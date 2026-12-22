@@ -26,7 +26,7 @@ Distinguish statutory requirements from your explanation."""
 
 def source_label(number: int, chunk: Chunk) -> str:
     """The header that lets the model, and the reader, trace a claim to a page."""
-    return f"[Source {number} | {chunk.section} | Pages {chunk.page_start}-{chunk.page_end}]"
+    return f"[Source {number} | {chunk.citation} | Pages {chunk.page_start}-{chunk.page_end}]"
 
 
 def build_prompt(question: str, chunks: Sequence[Chunk]) -> str:

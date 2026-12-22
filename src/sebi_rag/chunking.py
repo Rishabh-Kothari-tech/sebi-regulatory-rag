@@ -6,6 +6,7 @@ from collections.abc import Iterable
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
+from .citations import label_span, provision_labels
 from .config import Settings
 from .ingestion import SourceText
 from .parsing import Section, find_sections
@@ -18,7 +19,8 @@ class Chunk:
     id: str
     document: str
     version: str
-    section: str
+    section: str  # raw heading match, as in the notebook
+    citation: str  # corrected provision, shown to the model and the reader
     page_start: int
     page_end: int
     text: str
@@ -59,8 +61,10 @@ def chunk_spans(text: str, section: Section, max_chars: int) -> list[tuple[int, 
 
 def build_chunks(source: SourceText, settings: Settings) -> list[Chunk]:
     """Turn the document into numbered chunks whose pages come from source offsets."""
+    sections = find_sections(source.text)
+    provisions = provision_labels(source.text, sections)
     chunks: list[Chunk] = []
-    for section in find_sections(source.text):
+    for section, provision in zip(sections, provisions, strict=True):
         for start, end in chunk_spans(source.text, section, settings.max_chars):
             chunks.append(
                 Chunk(
@@ -68,6 +72,7 @@ def build_chunks(source: SourceText, settings: Settings) -> list[Chunk]:
                     document=settings.document_title,
                     version=settings.document_version,
                     section=section.label,
+                    citation=label_span(source.text, provision, start, end),
                     page_start=source.page_at(start),
                     page_end=source.page_at(end - 1),
                     text=source.text[start:end].strip(),
