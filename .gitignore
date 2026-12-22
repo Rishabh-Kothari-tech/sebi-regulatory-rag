@@ -1,0 +1,23 @@
+# Source documents and generated indexes: never commit
+data/*
+!data/README.md
+*.pdf
+*.faiss
+*.index
+*.npy
+*.pkl
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
