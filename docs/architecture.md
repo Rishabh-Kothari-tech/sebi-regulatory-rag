@@ -1,0 +1,77 @@
+# Architecture
+
+## Pipeline
+
+```mermaid
+flowchart TD
+    PDF["SEBI LODR PDF<br/>(supplied by the user)"] --> ING["ingestion.py<br/>text + page start offsets"]
+    ING --> PAR["parsing.py<br/>find headings by regex"]
+    PAR --> CHK["chunking.py<br/>split at sub-regulations, pack to 3,500 characters"]
+    PAR --> CIT["citations.py<br/>correct the provision label"]
+    CIT --> CHK
+    CHK --> BM["BM25 index"]
+    CHK --> EMB["MiniLM embeddings<br/>FAISS inner product"]
+    Q["Question"] --> BM
+    Q --> EMB
+    BM -->|top 25| RRF["fusion.py<br/>Reciprocal Rank Fusion, k = 60"]
+    EMB -->|top 25| RRF
+    RRF -->|top 8 chunks| PR["prompts.py<br/>numbered sources with provision and pages"]
+    Q --> PR
+    PR --> LLM["generation.py<br/>Gemini, with retry and fallback"]
+    LLM --> ANS["Answer with [Source N] citations"]
+```
+
+## Modules
+
+| Module | Responsibility |
+|---|---|
+| `config.py` | Every setting, with the notebook's values as defaults |
+| `ingestion.py` | PDF to one string, plus the offset where each page starts |
+| `parsing.py` | Heading regex, unchanged from the notebook |
+| `citations.py` | Corrects labels for schedule items and footnotes |
+| `chunking.py` | Offset-based chunks and their metadata |
+| `retrieval.py` | BM25, dense and hybrid retrieval, and the embedding cache |
+| `fusion.py` | Reciprocal Rank Fusion |
+| `prompts.py` | Answer instructions and source headers |
+| `generation.py` | Gemini client, retry and fallback |
+| `pipeline.py` | Connects the steps |
+| `cli.py` | `index`, `search` and `ask` commands |
+
+## How a page number survives
+
+```mermaid
+flowchart LR
+    A["Page texts"] --> B["Joined text<br/>+ start offset of each page"]
+    B --> C["Chunk = (start, end)<br/>offsets into the joined text"]
+    C --> D["page_at(start), page_at(end - 1)"]
+    D --> E["Chunk metadata"]
+    E --> F["Retrieved source"]
+    F --> G["Header in the prompt"]
+    G --> H["[Source N] in the answer"]
+```
+
+A citation is only as good as the weakest step in this chain. The notebook lost the position at the second step and searched for it afterwards, which is where the wrong pages came from.
+
+## What the LLM does, and does not do
+
+Eight chunks go to the model in fused order. The prompt asks it to find the provision that governs the question, set aside provisions that only sound similar, answer from the context alone, and say when the context is not enough.
+
+This is context selection by prompt. It is not a reranker and has not been evaluated as one. Its limits:
+
+- It can still pick the wrong provision.
+- It cannot use a provision that retrieval missed.
+- Eight chunks bring more distractors and more tokens than five.
+- A prompt can ask for legal accuracy but cannot guarantee it.
+
+## Differences from the notebook
+
+| Change | Reason | Effect on ranking |
+|---|---|---|
+| Out-of-range offsets raise an error | The notebook returned the last page, which hid the page bug | None |
+| Corrected provision labels | Half of the labels were wrong or differently formatted ([details](challenges_and_solutions.md#2-the-heading-regex-mislabels-provisions)) | None, because labels are not indexed |
+| Retry and fallback restored | They were in the development log but missing from the final notebook | None |
+| Prompt headers use the corrected label | So that the model cites the right provision | None. It does change the prompt, and no Gemini run with it has been recorded |
+| BM25 is rebuilt at start, not pickled | It is fast, and loading a pickle can execute code | None |
+| Embeddings are cached under a hash of the text and model | Avoids using stale vectors after a change | None |
+
+With these changes, the top ten fused results for the notebook's test question match the recorded output in order and in score.
