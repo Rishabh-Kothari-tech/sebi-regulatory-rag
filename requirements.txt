@@ -1,0 +1,7 @@
+# Exact versions used for the results in evaluation/results/ (Python 3.13).
+pymupdf==2.3
+rank-bm25==0.2.2
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+numpy==2.5.5
+google-genai==3.12.0

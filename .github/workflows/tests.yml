@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      # Tests use a fake encoder and a fake Gemini client, so torch, the PDF and an API key are not needed.
+      - run: pip install pymupdf rank-bm25 faiss-cpu numpy google-genai pytest ruff
+      - run: ruff check .
+      - run: pytest
