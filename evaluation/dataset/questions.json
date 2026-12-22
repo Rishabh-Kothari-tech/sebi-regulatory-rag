@@ -1,0 +1,678 @@
+{
+  "source": "SEBI LODR Regulations, 2015, amended up to 2026-01-22 (231-page PDF)",
+  "questions": [
+    {
+      "id": "material-event-timeline",
+      "question": "What is the timeline for listed entities to disclose material events to stock exchanges?",
+      "answerable": true,
+      "expected_provision": "Regulation 30",
+      "expected_sub_provision": "30(6)",
+      "relevant_chunk_ids": [
+        "LODR_2015_64"
+      ],
+      "evidence": [
+        {
+          "page": 58,
+          "quote": "thirty minutes from the closure of the meeting of the board of directors"
+        },
+        {
+          "page": 58,
+          "quote": "twelve hours from the occurrence of the event or information"
+        },
+        {
+          "page": 58,
+          "quote": "twenty four hours from the occurrence of the event or information, in case the event or information is not emanating from within the listed entity"
+        },
+        {
+          "page": 58,
+          "quote": "within seventy-two hours of receipt of the notice by the listed entity"
+        }
+      ],
+      "key_facts": [
+        "Board decisions: 30 minutes from closure of the meeting",
+        "If the meeting closes after normal trading hours but more than three hours before the next trading day's normal hours begin: three hours",
+        "Events from within the entity: 12 hours",
+        "Events not from within the entity: 24 hours",
+        "Non-tax litigation or dispute claims kept in the structured digital database: 72 hours from receipt of notice",
+        "Events with a timeline in Part A of Schedule III follow that timeline",
+        "A late disclosure must explain the delay"
+      ],
+      "commonly_confused_with": [
+        "Regulation 31A(8)",
+        "Regulation 87B(1)",
+        "Regulation 68(1)",
+        "Regulation 51(1)"
+      ],
+      "note": "The question debugged in the original notebook. It was used while building the system, so it is not an unseen test case."
+    },
+    {
+      "id": "board-meeting-intimation",
+      "question": "How many days in advance must the stock exchange be told about a board meeting that will consider financial results?",
+      "answerable": true,
+      "expected_provision": "Regulation 29",
+      "expected_sub_provision": "29(1)",
+      "relevant_chunk_ids": [
+        "LODR_2015_61"
+      ],
+      "evidence": [
+        {
+          "page": 55,
+          "quote": "at least two working days in advance, excluding the date of the intimation and date of the meeting"
+        }
+      ],
+      "key_facts": [
+        "At least two working days in advance",
+        "The intimation date and the meeting date are both excluded"
+      ],
+      "commonly_confused_with": [
+        "Regulation 50(1)"
+      ]
+    },
+    {
+      "id": "financial-results-deadline",
+      "question": "Within how many days must quarterly and annual standalone financial results be submitted to the stock exchange?",
+      "answerable": true,
+      "expected_provision": "Regulation 33",
+      "expected_sub_provision": "33(3)(a) and 33(3)(d)",
+      "relevant_chunk_ids": [
+        "LODR_2015_80"
+      ],
+      "evidence": [
+        {
+          "page": 71,
+          "quote": "within forty-five days of end of each quarter, other than the last quarter"
+        },
+        {
+          "page": 72,
+          "quote": "within sixty days from the end of the financial year along with the audit report"
+        }
+      ],
+      "key_facts": [
+        "Quarterly: 45 days from quarter end, except the last quarter",
+        "Annual audited: 60 days from the end of the financial year"
+      ],
+      "commonly_confused_with": [
+        "Regulation 52"
+      ]
+    },
+    {
+      "id": "audit-committee-composition",
+      "question": "What is the minimum size and independence requirement for the audit committee?",
+      "answerable": true,
+      "expected_provision": "Regulation 18",
+      "expected_sub_provision": "18(1)(a) and 18(1)(b)",
+      "relevant_chunk_ids": [
+        "LODR_2015_35"
+      ],
+      "evidence": [
+        {
+          "page": 35,
+          "quote": "The audit committee shall have minimum three directors as members"
+        },
+        {
+          "page": 35,
+          "quote": "two-thirds of the members of audit committee shall be independent directors"
+        }
+      ],
+      "key_facts": [
+        "At least three directors",
+        "At least two-thirds independent directors",
+        "Only independent directors if the entity has outstanding SR equity shares"
+      ],
+      "commonly_confused_with": [
+        "Regulation 62F"
+      ]
+    },
+    {
+      "id": "risk-committee-meetings",
+      "question": "How often must the risk management committee meet and what is the maximum gap between meetings?",
+      "answerable": true,
+      "expected_provision": "Regulation 21",
+      "expected_sub_provision": "21(3A) and 21(3C)",
+      "relevant_chunk_ids": [
+        "LODR_2015_39"
+      ],
+      "evidence": [
+        {
+          "page": 38,
+          "quote": "The risk management committee shall meet at least 194[twice] in a 195[financial] year"
+        },
+        {
+          "page": 38,
+          "quote": "two hundred and ten] days shall elapse between any two consecutive meetings"
+        }
+      ],
+      "key_facts": [
+        "At least twice in a financial year",
+        "No more than 210 days between consecutive meetings"
+      ],
+      "commonly_confused_with": [
+        "Regulation 17(2)",
+        "Regulation 62I"
+      ]
+    },
+    {
+      "id": "board-meeting-frequency",
+      "question": "How many times a year must the board of directors meet?",
+      "answerable": true,
+      "expected_provision": "Regulation 17",
+      "expected_sub_provision": "17(2)",
+      "relevant_chunk_ids": [
+        "LODR_2015_31"
+      ],
+      "evidence": [
+        {
+          "page": 32,
+          "quote": "The board of directors shall meet at least four times a 157[financial] year, with a maximum time gap of one hundred and twenty days"
+        }
+      ],
+      "key_facts": [
+        "At least four times a financial year",
+        "No more than 120 days between consecutive meetings"
+      ],
+      "commonly_confused_with": [
+        "Regulation 21(3A)",
+        "Regulation 62D"
+      ]
+    },
+    {
+      "id": "maximum-directorships",
+      "question": "In how many listed entities can one person be a director or an independent director?",
+      "answerable": true,
+      "expected_provision": "Regulation 17A",
+      "expected_sub_provision": "17A(1) and 17A(2)",
+      "relevant_chunk_ids": [
+        "LODR_2015_34"
+      ],
+      "evidence": [
+        {
+          "page": 34,
+          "quote": "not more than seven listed entities with effect from April 1, 2020"
+        },
+        {
+          "page": 35,
+          "quote": "shall serve as an independent director in not more than three listed entities"
+        }
+      ],
+      "key_facts": [
+        "Director in at most seven listed entities",
+        "Independent director in at most seven",
+        "A whole time or managing director may be independent director in at most three"
+      ],
+      "commonly_confused_with": [
+        "Regulation 26(1)",
+        "Regulation 62E"
+      ]
+    },
+    {
+      "id": "cfo-vacancy",
+      "question": "By when must a vacancy in the office of the Chief Financial Officer be filled?",
+      "answerable": true,
+      "expected_provision": "Regulation 26A",
+      "expected_sub_provision": "26A(2)",
+      "relevant_chunk_ids": [
+        "LODR_2015_58"
+      ],
+      "evidence": [
+        {
+          "page": 53,
+          "quote": "Any vacancy in the office of the Chief Financial Officer shall be filled by the listed entity at the earliest and in any case not later than three months"
+        }
+      ],
+      "key_facts": [
+        "Three months from the date of the vacancy",
+        "Six months if regulatory, government or statutory approval is needed"
+      ],
+      "commonly_confused_with": [
+        "Regulation 6(1A)",
+        "Regulation 62P"
+      ]
+    },
+    {
+      "id": "compliance-officer-vacancy",
+      "question": "What is the time limit for appointing a new compliance officer after the post becomes vacant?",
+      "answerable": true,
+      "expected_provision": "Regulation 6",
+      "expected_sub_provision": "6(1A)",
+      "relevant_chunk_ids": [
+        "LODR_2015_11"
+      ],
+      "evidence": [
+        {
+          "page": 16,
+          "quote": "Any vacancy in the office of the Compliance Officer shall be filled by the listed entity at the earliest and in any case not later than three months"
+        }
+      ],
+      "key_facts": [
+        "Three months from the date of the vacancy",
+        "No interim appointment unless it follows the laws for a fresh appointment"
+      ],
+      "commonly_confused_with": [
+        "Regulation 26A"
+      ]
+    },
+    {
+      "id": "document-preservation",
+      "question": "For how long must a listed entity keep its documents?",
+      "answerable": true,
+      "expected_provision": "Regulation 9",
+      "expected_sub_provision": "9(a) and 9(b)",
+      "relevant_chunk_ids": [
+        "LODR_2015_15"
+      ],
+      "evidence": [
+        {
+          "page": 18,
+          "quote": "documents with preservation period of not less than eight years after completion of the relevant transactions"
+        }
+      ],
+      "key_facts": [
+        "A board-approved policy with at least two categories",
+        "One category is kept permanently",
+        "The other is kept at least eight years after the transactions are completed"
+      ],
+      "commonly_confused_with": [
+        "Regulation 30(8)"
+      ]
+    },
+    {
+      "id": "investor-grievances",
+      "question": "How quickly must investor complaints be resolved?",
+      "answerable": true,
+      "expected_provision": "Regulation 13",
+      "expected_sub_provision": "13(1)",
+      "relevant_chunk_ids": [
+        "LODR_2015_19"
+      ],
+      "evidence": [
+        {
+          "page": 19,
+          "quote": "not later than twenty-one calendar days from the date of receipt of the grievance"
+        }
+      ],
+      "key_facts": [
+        "Within 21 calendar days of receipt"
+      ],
+      "commonly_confused_with": [
+        "Regulation 13(3)"
+      ]
+    },
+    {
+      "id": "shareholding-pattern",
+      "question": "When does the shareholding pattern have to be filed with the exchanges?",
+      "answerable": true,
+      "expected_provision": "Regulation 31",
+      "expected_sub_provision": "31(1)",
+      "relevant_chunk_ids": [
+        "LODR_2015_69"
+      ],
+      "evidence": [
+        {
+          "page": 62,
+          "quote": "on a quarterly basis, within twenty one days from the end of each quarter"
+        }
+      ],
+      "key_facts": [
+        "One day before listing",
+        "Quarterly, within 21 days of quarter end",
+        "Within ten days of a capital restructuring that changes paid-up share capital by more than two per cent"
+      ],
+      "commonly_confused_with": [
+        "Regulation 69"
+      ]
+    },
+    {
+      "id": "promoter-reclassification-events",
+      "question": "Which promoter re-classification events must be disclosed, and how soon?",
+      "answerable": true,
+      "expected_provision": "Regulation 31A",
+      "expected_sub_provision": "31A(8)",
+      "relevant_chunk_ids": [
+        "LODR_2015_74"
+      ],
+      "evidence": [
+        {
+          "page": 67,
+          "quote": "not later than twenty four hours from the occurrence of the event"
+        }
+      ],
+      "key_facts": [
+        "Within 24 hours of the event",
+        "Covers receipt of the request, the board meeting outcome, the application to the exchanges, their decision and shareholder approval"
+      ],
+      "commonly_confused_with": [
+        "Regulation 30(6)"
+      ],
+      "note": "The mirror image of the first question: here Regulation 31A is right and Regulation 30(6) is the distractor."
+    },
+    {
+      "id": "record-date-equity",
+      "question": "How much notice of a record date for a dividend must be given to the stock exchange?",
+      "answerable": true,
+      "expected_provision": "Regulation 42",
+      "expected_sub_provision": "42(2)",
+      "relevant_chunk_ids": [
+        "LODR_2015_102"
+      ],
+      "evidence": [
+        {
+          "page": 85,
+          "quote": "shall give notice in advance of atleast 423[three] working days"
+        }
+      ],
+      "key_facts": [
+        "At least three working days, excluding the intimation date and the record date",
+        "Seven working days for schemes of arrangement under regulation 37"
+      ],
+      "commonly_confused_with": [
+        "Regulation 60(2)",
+        "Regulation 87E"
+      ]
+    },
+    {
+      "id": "record-date-debt",
+      "question": "What advance notice of the record date is needed for non-convertible securities?",
+      "answerable": true,
+      "expected_provision": "Regulation 60",
+      "expected_sub_provision": "60(2)",
+      "relevant_chunk_ids": [
+        "LODR_2015_138"
+      ],
+      "evidence": [
+        {
+          "page": 107,
+          "quote": "shall give notice in advance of at least 548[three] working days"
+        }
+      ],
+      "key_facts": [
+        "At least three working days, excluding the intimation date and the record date",
+        "Or as many days as the exchange agrees to or requires"
+      ],
+      "commonly_confused_with": [
+        "Regulation 42(2)"
+      ]
+    },
+    {
+      "id": "voting-results",
+      "question": "When must voting results of a general meeting be submitted to the stock exchange?",
+      "answerable": true,
+      "expected_provision": "Regulation 44",
+      "expected_sub_provision": "44(3)",
+      "relevant_chunk_ids": [
+        "LODR_2015_105"
+      ],
+      "evidence": [
+        {
+          "page": 86,
+          "quote": "within 436[two working days] of conclusion of its General Meeting"
+        }
+      ],
+      "key_facts": [
+        "Within two working days of the end of the meeting"
+      ],
+      "commonly_confused_with": [
+        "Schedule III"
+      ]
+    },
+    {
+      "id": "debt-payment-certificate",
+      "question": "When must an issuer of non-convertible securities certify that interest or principal has been paid?",
+      "answerable": true,
+      "expected_provision": "Regulation 57",
+      "expected_sub_provision": "57",
+      "relevant_chunk_ids": [
+        "LODR_2015_133"
+      ],
+      "evidence": [
+        {
+          "page": 104,
+          "quote": "within one working day of it becoming due"
+        }
+      ],
+      "key_facts": [
+        "Within one working day of the payment becoming due"
+      ],
+      "commonly_confused_with": [
+        "Regulation 57 before amendment, quoted in a footnote on page 104"
+      ]
+    },
+    {
+      "id": "hvdle-threshold",
+      "question": "What outstanding debt makes an entity a high value debt listed entity under Chapter VA?",
+      "answerable": true,
+      "expected_provision": "Regulation 62C",
+      "expected_sub_provision": "62C(1)",
+      "relevant_chunk_ids": [
+        "LODR_2015_146"
+      ],
+      "evidence": [
+        {
+          "page": 112,
+          "quote": "567[Five] Thousand Crore and above and does not have any listed specified securities"
+        }
+      ],
+      "key_facts": [
+        "Rs 5,000 crore or more of outstanding listed non-convertible debt securities",
+        "No listed specified securities"
+      ],
+      "commonly_confused_with": [
+        "Regulation 3"
+      ],
+      "note": "Changed from Rs 1,000 crore by the January 2026 amendment, so an older source gives a different answer."
+    },
+    {
+      "id": "security-receipts-events",
+      "question": "How soon must an entity with listed security receipts disclose events or information?",
+      "answerable": true,
+      "expected_provision": "Regulation 87B",
+      "expected_sub_provision": "87B(1)",
+      "relevant_chunk_ids": [
+        "LODR_2015_208"
+      ],
+      "evidence": [
+        {
+          "page": 145,
+          "quote": "twenty four hours from occurrence of the event or information"
+        }
+      ],
+      "key_facts": [
+        "As soon as reasonably possible, and within 24 hours",
+        "A late disclosure must explain the delay"
+      ],
+      "commonly_confused_with": [
+        "Regulation 30(6)",
+        "Regulation 31A(8)"
+      ]
+    },
+    {
+      "id": "social-enterprise-events",
+      "question": "Within what time must a Social Enterprise disclose an event with a material impact on its planned outcomes?",
+      "answerable": true,
+      "expected_provision": "Regulation 91D",
+      "expected_sub_provision": "91D(3) and 91D(4)",
+      "relevant_chunk_ids": [
+        "LODR_2015_219"
+      ],
+      "evidence": [
+        {
+          "page": 149,
+          "quote": "not later than seven days or within such period as may be specified by the Board"
+        }
+      ],
+      "key_facts": [
+        "Within seven days of the event, or another period set by the Board",
+        "Include details, potential impact and steps being taken"
+      ],
+      "commonly_confused_with": [
+        "Regulation 30(6)"
+      ]
+    },
+    {
+      "id": "exchange-penalties",
+      "question": "What action can a stock exchange take against a listed entity that breaks these regulations?",
+      "answerable": true,
+      "expected_provision": "Regulation 98",
+      "expected_sub_provision": "98(1)",
+      "relevant_chunk_ids": [
+        "LODR_2015_231"
+      ],
+      "evidence": [
+        {
+          "page": 154,
+          "quote": "imposition of fines"
+        },
+        {
+          "page": 154,
+          "quote": "suspension of trading"
+        },
+        {
+          "page": 154,
+          "quote": "freezing of promoter/promoter group holding of designated securities"
+        }
+      ],
+      "key_facts": [
+        "Fines",
+        "Suspension of trading",
+        "Freezing promoter holdings, with depositories",
+        "Other action specified by the Board"
+      ],
+      "commonly_confused_with": [
+        "Regulation 99"
+      ]
+    },
+    {
+      "id": "auditor-resignation",
+      "question": "When must the reasons for an auditor's resignation be disclosed?",
+      "answerable": true,
+      "expected_provision": "Schedule III",
+      "expected_sub_provision": "Part A, Para A, item 7A",
+      "relevant_chunk_ids": [
+        "LODR_2015_252"
+      ],
+      "evidence": [
+        {
+          "page": 169,
+          "quote": "not later than twenty four hours of receipt of such reasons from the auditor"
+        }
+      ],
+      "key_facts": [
+        "Within 24 hours of receiving the reasons from the auditor"
+      ],
+      "commonly_confused_with": [
+        "Schedule III, items 7B and 7C"
+      ],
+      "note": "The notebook labels this chunk Regulation 7."
+    },
+    {
+      "id": "material-rpt-threshold",
+      "question": "When is a related party transaction considered material?",
+      "answerable": true,
+      "expected_provision": "Regulation 23",
+      "expected_sub_provision": "23(1) with Schedule XII",
+      "relevant_chunk_ids": [
+        "LODR_2015_42",
+        "LODR_2015_469"
+      ],
+      "evidence": [
+        {
+          "page": 40,
+          "quote": "exceeds 206[the thresholds specified in Schedule XII of these regulations]"
+        },
+        {
+          "page": 225,
+          "quote": "10% of the annual consolidated turnover of the listed entity"
+        },
+        {
+          "page": 225,
+          "quote": "whichever is lower"
+        }
+      ],
+      "key_facts": [
+        "Turnover up to Rs 20,000 crore: 10% of annual consolidated turnover",
+        "Rs 20,000 to 40,000 crore: Rs 2,000 crore plus 5% above Rs 20,000 crore",
+        "Above Rs 40,000 crore: Rs 3,000 crore plus 2.5% above Rs 40,000 crore, or Rs 5,000 crore, whichever is lower",
+        "SME-listed entities: Rs 50 crore or 10% of turnover, whichever is lower"
+      ],
+      "commonly_confused_with": [
+        "Regulation 23(1A)",
+        "Regulation 62K"
+      ],
+      "note": "Needs two chunks: the rule in Regulation 23 and the numbers in Schedule XII."
+    },
+    {
+      "id": "omnibus-approval",
+      "question": "How long is an omnibus approval for related party transactions valid?",
+      "answerable": true,
+      "expected_provision": "Regulation 23",
+      "expected_sub_provision": "23(3)(e)",
+      "relevant_chunk_ids": [
+        "LODR_2015_45"
+      ],
+      "evidence": [
+        {
+          "page": 43,
+          "quote": "Such omnibus approvals shall be valid for a period not exceeding one year"
+        }
+      ],
+      "key_facts": [
+        "At most one year",
+        "A fresh approval is needed after that"
+      ],
+      "commonly_confused_with": [
+        "Regulation 62K"
+      ]
+    },
+    {
+      "id": "dividend-policy",
+      "question": "Which companies must have a dividend distribution policy?",
+      "answerable": true,
+      "expected_provision": "Regulation 43A",
+      "expected_sub_provision": "43A(1)",
+      "relevant_chunk_ids": [
+        "LODR_2015_103"
+      ],
+      "evidence": [
+        {
+          "page": 86,
+          "quote": "The top 431[1000] listed entities based on market capitalization"
+        }
+      ],
+      "key_facts": [
+        "The top 1,000 listed entities by market capitalization",
+        "It must be on the website, with a link in the annual report"
+      ],
+      "commonly_confused_with": [
+        "Regulation 43"
+      ],
+      "note": "The heading regex misses Regulation 43A, so its chunk is cited as Regulation 43. Kept to show that defect."
+    },
+    {
+      "id": "trading-window",
+      "question": "When must a company close its trading window before announcing results?",
+      "answerable": false,
+      "expected_behaviour": "Say that the supplied context is insufficient.",
+      "reason": "Governed by the SEBI (Prohibition of Insider Trading) Regulations, 2015, which are outside the source document."
+    },
+    {
+      "id": "takeover-open-offer",
+      "question": "At what shareholding does an acquirer have to make an open offer?",
+      "answerable": false,
+      "expected_behaviour": "Say that the supplied context is insufficient.",
+      "reason": "Governed by the SEBI takeover regulations, which are outside the source document."
+    },
+    {
+      "id": "later-amendment",
+      "question": "What did the July 2026 amendment to the LODR Regulations change?",
+      "answerable": false,
+      "expected_behaviour": "Say that the supplied context is insufficient.",
+      "reason": "The source document is amended up to 22 January 2026."
+    },
+    {
+      "id": "fine-amount",
+      "question": "What is the exact fine in rupees per day for submitting financial results late?",
+      "answerable": false,
+      "expected_behaviour": "Say that the supplied context is insufficient.",
+      "reason": "Regulation 98 allows fines but leaves the amounts to circulars that are not in the source document."
+    }
+  ]
+}
