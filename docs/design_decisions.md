@@ -14,6 +14,7 @@
 | [DD-10](#dd-10-llm-based-context-selection) | Let the LLM choose among 8 chunks | Provisional |
 | [DD-11](#dd-11-citations) | Numbered sources with provision and pages | Accepted |
 | [DD-12](#dd-12-parent-child-retrieval) | Parent-child retrieval | Planned, not implemented |
+| [DD-13](#dd-13-model-fallback) | Fall back to a second Gemini model | Accepted |
 
 ## DD-01: PDF extraction
 
@@ -230,3 +231,21 @@
 **Evidence from experiments.** Indirect: embedding windows, a simple version of the idea, improved most metrics.
 
 **Current status.** Planned, not implemented.
+
+## DD-13: Model fallback
+
+**Problem.** `gemini-3.8-flash` returned `503 UNAVAILABLE` during periods of high demand. Retrieval had worked, but the user got no answer.
+
+**Options considered.** Fail at once, retry the same model, or retry and then use a second model.
+
+**Selected approach.** Up to three attempts on `gemini-3.8-flash`, waiting 5 and then 10 seconds, and then the same on `gemini-3.5-flash-lite`. If both fail, a clear error.
+
+**Why it was selected.** This is graceful degradation: a temporary problem at the provider costs some answer quality, perhaps, instead of the whole answer. Both models get the same prompt and the same sources.
+
+**Alternatives rejected.** Retrying alone was not enough, because all three attempts on the primary model failed in the recorded run. Only 5xx errors are retried, since repeating a request with a bad key cannot help.
+
+**Trade-offs.** The fallback may answer differently, and the two have not been compared. The command line prints which model answered. Both models come from one provider, so a wider outage still stops generation.
+
+**Evidence from experiments.** The [development log](../notebooks/02_development_log.ipynb) shows the fallback answering after three 503 errors. `tests/test_generation.py` covers the order, the waits and the case where both fail.
+
+**Current status.** Accepted.

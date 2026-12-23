@@ -31,7 +31,7 @@ A general chatbot may use an old version, invent a deadline, or give nothing to 
 - BM25 and dense retrieval, combined with Reciprocal Rank Fusion
 - Provision labels corrected for schedules and footnotes
 - A prompt that asks for the governing provision, citations, and a clear statement when the context is not enough
-- Gemini with retry and a fallback model
+- Gemini with retry and a fallback model, so a busy provider does not mean no answer
 - An evaluation dataset whose quotes are tested against the PDF
 
 ## Architecture
@@ -55,7 +55,7 @@ flowchart LR
 2. **Chunk.** The text is split at regulations and sub-regulations and packed to about 3,500 characters, which gives 471 chunks.
 3. **Retrieve.** BM25 finds exact terms. Dense search finds similar meaning. Each returns 25 chunks.
 4. **Fuse.** RRF adds `1 / (60 + rank)` from each list. It uses positions, because the two kinds of score cannot be compared.
-5. **Answer.** Eight chunks go to Gemini, each with its provision and pages.
+5. **Answer.** Eight chunks go to Gemini, each with its provision and pages. If `gemini-3.8-flash` keeps returning server errors such as `503 UNAVAILABLE`, the same prompt goes to `gemini-3.5-flash-lite`, and the output says which model answered. [Why](docs/design_decisions.md#dd-13-model-fallback)
 
 More in [architecture](docs/architecture.md) and [design decisions](docs/design_decisions.md).
 
