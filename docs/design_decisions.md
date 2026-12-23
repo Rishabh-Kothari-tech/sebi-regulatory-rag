@@ -192,7 +192,7 @@
 
 **Trade-offs.** More tokens and more distractors. The model can still choose wrongly, and cannot use what was not retrieved.
 
-**Evidence from experiments.** In [four hand-checked answers](answer_tests.md), each answer used the expected provision, once with unnecessary extra citations. Recall@8 equals recall@5 (0.94) on the dataset, so the three extra chunks have not yet shown a benefit.
+**Evidence from experiments.** In [four checked answers](answer_tests.md), each used the expected provision. Two were correct and two were partial successes. Recall@8 equals recall@5 (0.94) on the dataset, so the three extra chunks have not yet shown a benefit.
 
 **Current status.** Provisional until more answers are evaluated.
 
@@ -246,6 +246,6 @@
 
 **Trade-offs.** The fallback may answer differently, and the two have not been compared. The command line prints which model answered. Both models come from one provider, so a wider outage still stops generation.
 
-**Evidence from experiments.** The [development log](../notebooks/02_development_log.ipynb) shows the fallback answering after three 503 errors. `tests/test_generation.py` covers the order, the waits and the case where both fail.
+**Evidence from experiments.** The [development log](../notebooks/02_development_log.ipynb) shows the fallback answering after three 503 errors, and in the [answer tests](answer_tests.md) it answered all four questions. `tests/test_generation.py` covers the order, the waits and the case where both fail.
 
 **Current status.** Accepted.

@@ -23,9 +23,10 @@ This is a study project, not legal advice. Check any answer against the current 
 - Similar provisions for different entity types are not told apart.
 
 **Answers**
-- Only four answers have been checked, by hand, and their raw output is not in this repository. There is no accuracy or faithfulness score.
-- The revised prompt does not fully stop the model from citing similar provisions that do not apply ([test 2](answer_tests.md#test-2-website-disclosure-retention)).
-- Text that has been replaced can reach the model from footnotes, most clearly for promoter re-classification ([test 3](answer_tests.md#test-3-promoter-re-classification)).
+- Only four answers have been checked, all from the fallback model. There is no accuracy or faithfulness score, and no saved answer from `gemini-3.8-flash` at all.
+- The prompt does not fully stop the model from citing similar provisions that do not apply ([test 2](answer_tests.md#test-2-website-disclosure-retention)).
+- The model can misread an exception, even with the right text in front of it ([test 3](answer_tests.md#test-3-promoter-re-classification)).
+- Replaced wording reaches the model from footnotes and has been cited as current law ([test 3](answer_tests.md#test-3-promoter-re-classification)).
 - Citations are requested in the prompt but not checked when an answer is given.
 
 ## Roadmap
@@ -34,9 +35,9 @@ Nothing below is implemented. The order is by expected value for effort.
 
 | # | Item | Why |
 |---:|---|---|
-| 1 | Run and grade the answer evaluation, saving raw answers | Four hand-checked answers are not enough |
-| 2 | Embed long chunks in windows | Improved most metrics in [experiment 3](retrieval_experiments.md#experiment-3-embedding-windows) |
-| 3 | Separate footnotes from the main text | Removes noise and superseded wording, which matters for [test 3](answer_tests.md#test-3-promoter-re-classification) |
+| 1 | Separate footnotes from the main text | Replaced wording was cited as current law in [test 3](answer_tests.md#test-3-promoter-re-classification) |
+| 2 | Run and grade the answer evaluation on the whole dataset | Four checked answers are not enough |
+| 3 | Embed long chunks in windows | Improved most metrics in [experiment 3](retrieval_experiments.md#experiment-3-embedding-windows) |
 | 4 | Store chapter and entity type for each chunk | Targets confusion between similar provisions |
 | 5 | Check citations before showing an answer | The checks already exist in the evaluation script |
 | 6 | Parent-child retrieval | Search small clauses, send the whole sub-regulation |

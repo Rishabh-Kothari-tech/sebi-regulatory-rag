@@ -14,7 +14,7 @@ python -m evaluation.scripts.run_retrieval_eval --rerank   # adds the cross-enco
 python -m evaluation.scripts.run_answer_eval
 ```
 
-**Status:** retrieval has been measured. `run_answer_eval.py` has not been run, so there is no answer file in `results/`. Four answers from Colab were checked by hand and are described in [answer tests](../docs/answer_tests.md).
+**Status:** retrieval has been measured. `run_answer_eval.py` has not been run, so there is no answer file in `results/`. Four answers saved in `notebooks/03_answer_tests.ipynb` were checked against the PDF, described in [answer tests](../docs/answer_tests.md).
 
 Metric definitions, results and the scoring rubric are in [docs/evaluation.md](../docs/evaluation.md).
 

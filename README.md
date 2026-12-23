@@ -18,14 +18,14 @@ Retrieval on 25 questions, each checked against the PDF:
 
 The hybrid is best at five chunks, and BM25 alone is better on the other three columns. The dataset is small, so read these as early signals. [Full results and caveats](docs/evaluation.md)
 
-Generated answers have been checked by hand on four questions only, which is too few for a score:
+Generated answers have been checked against the PDF on four questions only, which is too few for a score. All four came from the fallback model, because the primary was unavailable:
 
 | Question about | Expected | Outcome |
 |---|---|---|
-| Deadlines for disclosing material events | Regulation 30(6) | Correct provision and source |
+| Deadlines for disclosing material events | Regulation 30(6) | Correct, with one provision that was not needed |
 | How long disclosures stay on the website | Regulation 30(8) | **Partial.** Five years is right, but Regulations 87B(5) and 51(3) were cited too |
-| Re-classifying a promoter as public | Regulation 31A | Promising. The details still need checking against the PDF |
-| Duties after a material event is disclosed | Regulation 30(7) | Appropriate answer from the right provision |
+| Re-classifying a promoter as public | Regulation 31A | **Partial.** The main steps are right, but one exception is misread and some citations are to replaced text |
+| Duties after a material event is disclosed | Regulation 30(7) | Correct |
 
 [What was asked, retrieved and learned](docs/answer_tests.md)
 
@@ -89,7 +89,9 @@ More in [architecture](docs/architecture.md) and [design decisions](docs/design_
 
 **Half of the provision labels were wrong.** Item 7 of Schedule III was labelled "Regulation 7", and footnote dates became "Regulation 01". 236 of 471 labels were corrected. [Details](docs/challenges_and_solutions.md#2-the-heading-regex-mislabels-provisions)
 
-**A stricter prompt did not stop over-citation.** The prompt tells the model to ignore provisions that only sound similar. Asked how long disclosures must stay on the website, it still cited matching rules for security receipts and debt securities. The right chunk was already 1st, so this was not a retrieval failure. [Test 2](docs/answer_tests.md#test-2-website-disclosure-retention)
+**A stricter prompt did not stop over-citation.** The prompt tells the model not to list regulations that are not needed. Asked how long disclosures must stay on the website, it still cited matching rules for security receipts and debt securities. The right chunk was already 1st, so this was not a retrieval failure. [Test 2](docs/answer_tests.md#test-2-website-disclosure-retention)
+
+**An answer cited a rule that no longer exists.** Old wording sits in the PDF's footnotes, and the chunks include it. Asked about promoter re-classification, the model gave wording that was replaced in 2018 as current law. The citation was faithful and the statement was wrong. [Test 3](docs/answer_tests.md#test-3-promoter-re-classification)
 
 **The embedding model skips the end of long chunks.** It reads 256 tokens, and 181 chunks are longer. An experiment with overlapping windows raised recall@5 from 0.94 to 0.98 and MRR from 0.63 to 0.73. It is not in the pipeline yet. [Experiment](docs/retrieval_experiments.md#experiment-3-embedding-windows)
 
@@ -142,7 +144,7 @@ python -m evaluation.scripts.run_retrieval_eval            # repeat the measurem
 src/sebi_rag/     the package: ingestion, parsing, chunking, citations, retrieval, fusion, generation
 tests/            unit tests, plus checks against the real PDF
 evaluation/       questions, metrics, scripts and recorded results
-notebooks/        the original prototype and development log
+notebooks/        the prototype, development log and answer tests
 docs/             architecture, decisions, experiments, challenges, evaluation
 examples/         one recorded answer, checked against the source
 data/             where you put the PDF (not included)
@@ -155,7 +157,7 @@ data/             where you put the PDF (not included)
 - Similar provisions for different entities still compete. One question of 25 misses its provision completely.
 - The model can cite similar provisions that do not apply. Citations are not verified when it answers.
 
-Next: save and grade answers to the full question set, embed long chunks in windows, separate footnotes from the main text, and check citations before showing an answer. See [limitations and roadmap](docs/limitations_and_roadmap.md).
+Next: separate footnotes from the main text, grade answers to the full question set, embed long chunks in windows, and check citations before showing an answer. See [limitations and roadmap](docs/limitations_and_roadmap.md).
 
 ## Source and acknowledgements
 
