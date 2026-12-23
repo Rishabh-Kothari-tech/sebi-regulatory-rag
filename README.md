@@ -16,7 +16,18 @@ Retrieval on 25 questions, each checked against the PDF:
 | Dense (MiniLM) | 0.36 | 0.70 | 0.86 | 0.528 |
 | **Hybrid with RRF (used here)** | 0.36 | **0.94** | 0.94 | 0.627 |
 
-The hybrid is best at five chunks, and BM25 alone is better on the other three columns. The dataset is small, so read these as early signals. **Answer quality has not been measured yet.** [Full results and caveats](docs/evaluation.md)
+The hybrid is best at five chunks, and BM25 alone is better on the other three columns. The dataset is small, so read these as early signals. [Full results and caveats](docs/evaluation.md)
+
+Generated answers have been checked by hand on four questions only, which is too few for a score:
+
+| Question about | Expected | Outcome |
+|---|---|---|
+| Deadlines for disclosing material events | Regulation 30(6) | Correct provision and source |
+| How long disclosures stay on the website | Regulation 30(8) | **Partial.** Five years is right, but Regulations 87B(5) and 51(3) were cited too |
+| Re-classifying a promoter as public | Regulation 31A | Promising. The details still need checking against the PDF |
+| Duties after a material event is disclosed | Regulation 30(7) | Appropriate answer from the right provision |
+
+[What was asked, retrieved and learned](docs/answer_tests.md)
 
 ## The problem
 
@@ -57,6 +68,8 @@ flowchart LR
 4. **Fuse.** RRF adds `1 / (60 + rank)` from each list. It uses positions, because the two kinds of score cannot be compared.
 5. **Answer.** Eight chunks go to Gemini, each with its provision and pages. If `gemini-3.8-flash` keeps returning server errors such as `503 UNAVAILABLE`, the same prompt goes to `gemini-3.5-flash-lite`, and the output says which model answered. [Why](docs/design_decisions.md#dd-13-model-fallback)
 
+**Finding a provision and understanding it are separate jobs.** Retrieval decides what the model can see. The model then decides which of the eight provisions applies. It cannot recover one that retrieval missed, so retrieval is measured on its own.
+
 More in [architecture](docs/architecture.md) and [design decisions](docs/design_decisions.md).
 
 | Part | Tool |
@@ -75,6 +88,8 @@ More in [architecture](docs/architecture.md) and [design decisions](docs/design_
 **Citations pointed to page "231-1".** Pages were found by searching for each chunk's text. An earlier fix had changed that text slightly, so for 150 of 471 chunks the search failed and returned -1, which was read as the last page. Chunks now carry their offsets from the start. [Analysis](docs/challenges_and_solutions.md#1-wrong-page-numbers)
 
 **Half of the provision labels were wrong.** Item 7 of Schedule III was labelled "Regulation 7", and footnote dates became "Regulation 01". 236 of 471 labels were corrected. [Details](docs/challenges_and_solutions.md#2-the-heading-regex-mislabels-provisions)
+
+**A stricter prompt did not stop over-citation.** The prompt tells the model to ignore provisions that only sound similar. Asked how long disclosures must stay on the website, it still cited matching rules for security receipts and debt securities. The right chunk was already 1st, so this was not a retrieval failure. [Test 2](docs/answer_tests.md#test-2-website-disclosure-retention)
 
 **The embedding model skips the end of long chunks.** It reads 256 tokens, and 181 chunks are longer. An experiment with overlapping windows raised recall@5 from 0.94 to 0.98 and MRR from 0.63 to 0.73. It is not in the pipeline yet. [Experiment](docs/retrieval_experiments.md#experiment-3-embedding-windows)
 
@@ -136,9 +151,9 @@ data/             where you put the PDF (not included)
 ## Limitations and next steps
 
 - One document, one version. No circulars and no other SEBI regulations.
-- Footnotes with old wording are mixed into the text.
+- Footnotes with old wording are mixed into the text, so a superseded rule can reach the model.
 - Similar provisions for different entities still compete. One question of 25 misses its provision completely.
-- Citations are requested from the model but not verified when it answers.
+- The model can cite similar provisions that do not apply. Citations are not verified when it answers.
 
 Next: save and grade answers to the full question set, embed long chunks in windows, separate footnotes from the main text, and check citations before showing an answer. See [limitations and roadmap](docs/limitations_and_roadmap.md).
 

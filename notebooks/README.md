@@ -11,5 +11,6 @@ What was changed before publishing: a personal Google Drive folder name was repl
 
 The notebooks need Colab, a mounted Drive and a `GEMINI_API_KEY` Colab secret, so they are for reading rather than running. Two things to know when reading them:
 
+- The four answers in [answer tests](../docs/answer_tests.md) come from a later Colab session. That notebook is not in this repository.
 - The last `ask_sebi` call in `01_prototype.ipynb` ended in a `503 UNAVAILABLE` error. The successful answers are in `02_development_log.ipynb`.
 - The page numbers `231-1` and `231-2` in the log are the page-mapping bug described in `docs/challenges_and_solutions.md`.

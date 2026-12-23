@@ -23,9 +23,10 @@ This is a study project, not legal advice. Check any answer against the current 
 - Similar provisions for different entity types are not told apart.
 
 **Answers**
-- Answer quality has not been measured.
+- Only four answers have been checked, by hand, and their raw output is not in this repository. There is no accuracy or faithfulness score.
+- The revised prompt does not fully stop the model from citing similar provisions that do not apply ([test 2](answer_tests.md#test-2-website-disclosure-retention)).
+- Text that has been replaced can reach the model from footnotes, most clearly for promoter re-classification ([test 3](answer_tests.md#test-3-promoter-re-classification)).
 - Citations are requested in the prompt but not checked when an answer is given.
-- The eight-chunk prompt has no recorded successful run.
 
 ## Roadmap
 
@@ -33,9 +34,9 @@ Nothing below is implemented. The order is by expected value for effort.
 
 | # | Item | Why |
 |---:|---|---|
-| 1 | Run and grade the answer evaluation | The largest unknown |
+| 1 | Run and grade the answer evaluation, saving raw answers | Four hand-checked answers are not enough |
 | 2 | Embed long chunks in windows | Improved most metrics in [experiment 3](retrieval_experiments.md#experiment-3-embedding-windows) |
-| 3 | Separate footnotes from the main text | Removes noise and superseded wording |
+| 3 | Separate footnotes from the main text | Removes noise and superseded wording, which matters for [test 3](answer_tests.md#test-3-promoter-re-classification) |
 | 4 | Store chapter and entity type for each chunk | Targets confusion between similar provisions |
 | 5 | Check citations before showing an answer | The checks already exist in the evaluation script |
 | 6 | Parent-child retrieval | Search small clauses, send the whole sub-regulation |

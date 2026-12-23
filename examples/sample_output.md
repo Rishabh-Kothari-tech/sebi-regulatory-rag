@@ -8,7 +8,7 @@ This is a real answer, copied from [the development log](../notebooks/02_develop
 | Model | `gemini-3.5-flash-lite`, the fallback, after three 503 errors from `gemini-3.8-flash` |
 | Version | Notebook, after the page fix: five chunks and the earlier, shorter prompt |
 
-The shipped version sends eight chunks with a stricter prompt and corrected labels. No successful run of it has been recorded.
+The shipped version sends eight chunks with a stricter prompt and corrected labels. Four answers from a later Colab session are described in [answer tests](../docs/answer_tests.md), but their raw output is not saved here.
 
 ## Answer
 

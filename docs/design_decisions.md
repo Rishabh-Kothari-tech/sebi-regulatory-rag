@@ -192,9 +192,9 @@
 
 **Trade-offs.** More tokens and more distractors. The model can still choose wrongly, and cannot use what was not retrieved.
 
-**Evidence from experiments.** None for answer quality. Recall@8 equals recall@5 (0.94) on this dataset, so the three extra chunks have not yet shown a benefit.
+**Evidence from experiments.** In [four hand-checked answers](answer_tests.md), each answer used the expected provision, once with unnecessary extra citations. Recall@8 equals recall@5 (0.94) on the dataset, so the three extra chunks have not yet shown a benefit.
 
-**Current status.** Provisional until answers are evaluated.
+**Current status.** Provisional until more answers are evaluated.
 
 ## DD-11: Citations
 
