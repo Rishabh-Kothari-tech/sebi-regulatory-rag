@@ -70,7 +70,7 @@ More in [architecture](docs/architecture.md) and [design decisions](docs/design_
 
 ## What went wrong, and what it taught
 
-**One question gave the wrong idea about the reranker.** For a question about disclosure deadlines, the right provision (Regulation 30(6)) was 4th. A cross-encoder moved it down to 7th and put promoter re-classification first, because that text sounds almost the same as the question. The reranker was removed. Testing it later on all 25 questions gave a different picture: it helped 9, hurt 3, and raised MRR from 0.63 to 0.76. It is still out of the pipeline, and whether to bring it back is an open decision. [Experiment](docs/retrieval_experiments.md#experiment-2-cross-encoder-reranking)
+**A reranker mistook similar wording for the applicable rule.** For a question about disclosure deadlines, the right provision (Regulation 30(6)) was 4th after fusion. The cross-encoder `ms-marco-MiniLM-L-6-v2` moved it down to 7th and put promoter re-classification (Regulation 31A) first, because that text sounds almost the same as the question. With five chunks sent to the model, the answer would have been lost, so the reranker was removed. This is one model on one question, not proof against rerankers: a later test on 25 questions found that it helped 9 and hurt 3. It stays out of the pipeline, as a recorded experiment to repeat on a larger dataset. [Experiment](docs/retrieval_experiments.md#experiment-2-cross-encoder-reranking)
 
 **Citations pointed to page "231-1".** Pages were found by searching for each chunk's text. An earlier fix had changed that text slightly, so for 150 of 471 chunks the search failed and returned -1, which was read as the last page. Chunks now carry their offsets from the start. [Analysis](docs/challenges_and_solutions.md#1-wrong-page-numbers)
 
@@ -140,7 +140,7 @@ data/             where you put the PDF (not included)
 - Similar provisions for different entities still compete. One question of 25 misses its provision completely.
 - Citations are requested from the model but not verified when it answers.
 
-Next: grade real answers, decide on the reranker, embed long chunks in windows, and separate footnotes from the main text. See [limitations and roadmap](docs/limitations_and_roadmap.md).
+Next: save and grade answers to the full question set, embed long chunks in windows, separate footnotes from the main text, and check citations before showing an answer. See [limitations and roadmap](docs/limitations_and_roadmap.md).
 
 ## Source and acknowledgements
 

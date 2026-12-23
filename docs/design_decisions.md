@@ -9,8 +9,8 @@
 | [DD-05](#dd-05-dense-retrieval) | MiniLM and FAISS | Provisional |
 | [DD-06](#dd-06-hybrid-retrieval) | Use both retrievers | Accepted |
 | [DD-07](#dd-07-reciprocal-rank-fusion) | RRF, k = 60 | Accepted |
-| [DD-08](#dd-08-cross-encoder-reranking) | Try a cross-encoder | Experimentally rejected on one question, later contradicted |
-| [DD-09](#dd-09-removing-the-reranker) | Remove it | In force, due for review |
+| [DD-08](#dd-08-cross-encoder-reranking) | Try a cross-encoder | Tested, not adopted |
+| [DD-09](#dd-09-removing-the-reranker) | Remove it | In force |
 | [DD-10](#dd-10-llm-based-context-selection) | Let the LLM choose among 8 chunks | Provisional |
 | [DD-11](#dd-11-citations) | Numbered sources with provision and pages | Accepted |
 | [DD-12](#dd-12-parent-child-retrieval) | Parent-child retrieval | Planned, not implemented |
@@ -157,7 +157,7 @@
 
 **Evidence from experiments.** The target fell from 4th to 7th, and Regulation 31A rose to 1st. On all 25 questions it helped 9 and hurt 3, and MRR rose from 0.627 to 0.764. [Experiment 2](retrieval_experiments.md#experiment-2-cross-encoder-reranking).
 
-**Current status.** Experimentally rejected in the notebook, on one question. The wider test points the other way.
+**Current status.** Tested, not adopted. It was rejected on one question, and the wider test points the other way.
 
 ## DD-09: Removing the reranker
 
@@ -175,7 +175,7 @@
 
 **Evidence from experiments.** The same as DD-08. The first question supports removal, and the 25-question test does not.
 
-**Current status.** In force, due for review. The pipeline follows the original decision until the owner changes it.
+**Current status.** In force. The reranker is kept as a labelled experiment. Rerankers can be tested again when there is a larger dataset.
 
 ## DD-10: LLM-based context selection
 

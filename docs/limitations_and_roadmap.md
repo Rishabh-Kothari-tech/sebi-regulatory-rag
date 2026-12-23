@@ -34,14 +34,13 @@ Nothing below is implemented. The order is by expected value for effort.
 | # | Item | Why |
 |---:|---|---|
 | 1 | Run and grade the answer evaluation | The largest unknown |
-| 2 | Decide whether to bring the reranker back | It raised MRR from 0.627 to 0.764 in [experiment 2](retrieval_experiments.md#experiment-2-cross-encoder-reranking) |
-| 3 | Embed long chunks in windows | Improved most metrics in [experiment 3](retrieval_experiments.md#experiment-3-embedding-windows) |
-| 4 | Separate footnotes from the main text | Removes noise and superseded wording |
-| 5 | Store chapter and entity type for each chunk | Targets confusion between similar provisions |
-| 6 | Check citations before showing an answer | The checks already exist in the evaluation script |
-| 7 | Parent-child retrieval | Search small clauses, send the whole sub-regulation |
-| 8 | Larger, independently labelled dataset | Needed before trusting small differences |
-| 9 | Compare embedding models and rerankers, including legal ones | Only meaningful after 8 |
-| 10 | Query expansion and following cross-references | For questions that need Regulation 23 and Schedule XII together |
-| 11 | Several versions of the document, with dates | For questions about a point in time |
-| 12 | User interface, deployment and monitoring | After answer quality is known |
+| 2 | Embed long chunks in windows | Improved most metrics in [experiment 3](retrieval_experiments.md#experiment-3-embedding-windows) |
+| 3 | Separate footnotes from the main text | Removes noise and superseded wording |
+| 4 | Store chapter and entity type for each chunk | Targets confusion between similar provisions |
+| 5 | Check citations before showing an answer | The checks already exist in the evaluation script |
+| 6 | Parent-child retrieval | Search small clauses, send the whole sub-regulation |
+| 7 | Larger, independently labelled dataset | Needed before trusting small differences |
+| 8 | Compare embedding models and rerankers, including legal ones | The removed reranker raised MRR from 0.627 to 0.764 in [experiment 2](retrieval_experiments.md#experiment-2-cross-encoder-reranking), but only 7 can settle it |
+| 9 | Query expansion and following cross-references | For questions that need Regulation 23 and Schedule XII together |
+| 10 | Several versions of the document, with dates | For questions about a point in time |
+| 11 | User interface, deployment and monitoring | After answer quality is known |

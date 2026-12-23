@@ -7,7 +7,7 @@ These are the original Colab notebooks, kept as evidence of how the project deve
 | `01_prototype.ipynb` | The final prototype, with its recorded outputs. The rankings and reranker scores quoted in `docs/` come from here. |
 | `02_development_log.ipynb` | The working log: earlier versions of cells, the errors that came up, and the diagnosis notes. It includes debugging advice from an AI assistant, left in place so the record is accurate. |
 
-What was changed before publishing: a personal Google Drive folder name was replaced with `<project-folder>`, and Colab cell metadata, progress-bar widgets and one empty cell were removed. Code, printed results and error messages are unchanged.
+What was changed before publishing: a personal Google Drive folder name was replaced with `<project-folder>`, and Colab cell metadata, progress-bar widgets and one empty cell were removed. Two short notes were added to `01_prototype.ipynb`, each starting with "Note added for this repository": one marks the reranker cells as a removed experiment, and one says where the fallback version of `ask_sebi` is. Code, printed results and error messages are unchanged.
 
 The notebooks need Colab, a mounted Drive and a `GEMINI_API_KEY` Colab secret, so they are for reading rather than running. Two things to know when reading them:
 

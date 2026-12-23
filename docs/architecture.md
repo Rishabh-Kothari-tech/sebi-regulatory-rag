@@ -19,7 +19,12 @@ flowchart TD
     Q --> PR
     PR --> LLM["generation.py<br/>Gemini, with retry and fallback"]
     LLM --> ANS["Answer with [Source N] citations"]
+    RRF -.->|"experiment only"| CE["Cross-encoder reranker<br/>tested, then REMOVED"]
+    classDef removed fill:#f3f3f3,stroke:#999,color:#666,stroke-dasharray: 5 5
+    class CE removed
 ```
+
+The dashed box is not part of the pipeline. A cross-encoder was tested on the 25 fused candidates and taken out, and nothing in `src/sebi_rag/` loads it. [Experiment 2](retrieval_experiments.md#experiment-2-cross-encoder-reranking) has the results.
 
 ## Modules
 
