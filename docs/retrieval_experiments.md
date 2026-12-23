@@ -73,7 +73,7 @@ The refactored code gives the same ten chunks in the same order with the same sc
 - *The model was trained on web search.* MS MARCO rewards a passage that looks like an answer to a search query. It does not teach a model to check who a rule applies to.
 - *The target chunk is noisy.* It opens with sub-regulation (5) and several footnotes. Regulation 31A(8) is a short chunk with nothing else in it. Part of this result may be a chunking problem.
 
-**Decision at the time.** The reranker was removed. It added a model and a step, and made the one observed case worse.
+**Decision.** The reranker was removed. It added a model and a step, and made the one observed case worse. This says something about this model on this question. It does not show that rerankers in general are ineffective.
 
 ### Part 2: all 25 questions, in this repository
 
@@ -94,7 +94,7 @@ The largest gain is the question the shipped pipeline misses: Regulation 29, on 
 
 **Reading.** The notebook's question was one of the three cases that got worse. The observation was real, but it was not typical. On this dataset the general-purpose reranker helps more often than it hurts.
 
-**Status.** The pipeline still has no reranker, because that was the project's design decision and 25 questions with 9 gains and 3 losses are suggestive, not conclusive. The evidence no longer supports calling the reranker harmful. The decision should be reviewed.
+**Status.** Removed from the pipeline and kept only as an experiment, behind the `--rerank` option of the evaluation script. The failure it was removed for is real: a similar but inapplicable provision can be put first, and the right one can fall out of the context. The wider result means the reranker cannot be called harmful overall. With 25 questions, 9 gains and 3 losses are suggestive, not conclusive, so rerankers are worth testing again on a larger dataset.
 
 Two limits hold for any result. A reranker only reorders what it is given, so it cannot recover a chunk that was not retrieved. And a high score does not show that a rule applies.
 

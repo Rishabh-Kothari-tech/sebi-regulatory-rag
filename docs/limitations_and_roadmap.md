@@ -23,9 +23,10 @@ This is a study project, not legal advice. Check any answer against the current 
 - Similar provisions for different entity types are not told apart.
 
 **Answers**
-- Answer quality has not been measured.
+- Only four answers have been checked, by hand, and their raw output is not in this repository. There is no accuracy or faithfulness score.
+- The revised prompt does not fully stop the model from citing similar provisions that do not apply ([test 2](answer_tests.md#test-2-website-disclosure-retention)).
+- Text that has been replaced can reach the model from footnotes, most clearly for promoter re-classification ([test 3](answer_tests.md#test-3-promoter-re-classification)).
 - Citations are requested in the prompt but not checked when an answer is given.
-- The eight-chunk prompt has no recorded successful run.
 
 ## Roadmap
 
@@ -33,15 +34,14 @@ Nothing below is implemented. The order is by expected value for effort.
 
 | # | Item | Why |
 |---:|---|---|
-| 1 | Run and grade the answer evaluation | The largest unknown |
-| 2 | Decide whether to bring the reranker back | It raised MRR from 0.627 to 0.764 in [experiment 2](retrieval_experiments.md#experiment-2-cross-encoder-reranking) |
-| 3 | Embed long chunks in windows | Improved most metrics in [experiment 3](retrieval_experiments.md#experiment-3-embedding-windows) |
-| 4 | Separate footnotes from the main text | Removes noise and superseded wording |
-| 5 | Store chapter and entity type for each chunk | Targets confusion between similar provisions |
-| 6 | Check citations before showing an answer | The checks already exist in the evaluation script |
-| 7 | Parent-child retrieval | Search small clauses, send the whole sub-regulation |
-| 8 | Larger, independently labelled dataset | Needed before trusting small differences |
-| 9 | Compare embedding models and rerankers, including legal ones | Only meaningful after 8 |
-| 10 | Query expansion and following cross-references | For questions that need Regulation 23 and Schedule XII together |
-| 11 | Several versions of the document, with dates | For questions about a point in time |
-| 12 | User interface, deployment and monitoring | After answer quality is known |
+| 1 | Run and grade the answer evaluation, saving raw answers | Four hand-checked answers are not enough |
+| 2 | Embed long chunks in windows | Improved most metrics in [experiment 3](retrieval_experiments.md#experiment-3-embedding-windows) |
+| 3 | Separate footnotes from the main text | Removes noise and superseded wording, which matters for [test 3](answer_tests.md#test-3-promoter-re-classification) |
+| 4 | Store chapter and entity type for each chunk | Targets confusion between similar provisions |
+| 5 | Check citations before showing an answer | The checks already exist in the evaluation script |
+| 6 | Parent-child retrieval | Search small clauses, send the whole sub-regulation |
+| 7 | Larger, independently labelled dataset | Needed before trusting small differences |
+| 8 | Compare embedding models and rerankers, including legal ones | The removed reranker raised MRR from 0.627 to 0.764 in [experiment 2](retrieval_experiments.md#experiment-2-cross-encoder-reranking), but only 7 can settle it |
+| 9 | Query expansion and following cross-references | For questions that need Regulation 23 and Schedule XII together |
+| 10 | Several versions of the document, with dates | For questions about a point in time |
+| 11 | User interface, deployment and monitoring | After answer quality is known |

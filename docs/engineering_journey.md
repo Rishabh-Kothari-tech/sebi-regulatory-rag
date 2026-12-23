@@ -82,6 +82,8 @@ The final notebook sends eight chunks and a prompt that asks the model to separa
 
 This version was not proven in the notebook. Its only recorded call ended in another 503, and by then the retry and fallback code had been dropped. The recorded answers come from the earlier version, with five chunks and a shorter prompt.
 
+The author later ran four questions in Colab. Each answer used the expected provision. One also cited two similar provisions that did not apply, so the revised prompt does not fully prevent over-citation. [Answer tests](answer_tests.md) has the details and what is missing from the record.
+
 ## 10. This repository
 
 The notebook became a package, with the notebook's output used as the test of correctness. Refactoring and measuring then showed five things the notebook had not:

@@ -9,11 +9,12 @@
 | [DD-05](#dd-05-dense-retrieval) | MiniLM and FAISS | Provisional |
 | [DD-06](#dd-06-hybrid-retrieval) | Use both retrievers | Accepted |
 | [DD-07](#dd-07-reciprocal-rank-fusion) | RRF, k = 60 | Accepted |
-| [DD-08](#dd-08-cross-encoder-reranking) | Try a cross-encoder | Experimentally rejected on one question, later contradicted |
-| [DD-09](#dd-09-removing-the-reranker) | Remove it | In force, due for review |
+| [DD-08](#dd-08-cross-encoder-reranking) | Try a cross-encoder | Tested, not adopted |
+| [DD-09](#dd-09-removing-the-reranker) | Remove it | In force |
 | [DD-10](#dd-10-llm-based-context-selection) | Let the LLM choose among 8 chunks | Provisional |
 | [DD-11](#dd-11-citations) | Numbered sources with provision and pages | Accepted |
 | [DD-12](#dd-12-parent-child-retrieval) | Parent-child retrieval | Planned, not implemented |
+| [DD-13](#dd-13-model-fallback) | Fall back to a second Gemini model | Accepted |
 
 ## DD-01: PDF extraction
 
@@ -157,7 +158,7 @@
 
 **Evidence from experiments.** The target fell from 4th to 7th, and Regulation 31A rose to 1st. On all 25 questions it helped 9 and hurt 3, and MRR rose from 0.627 to 0.764. [Experiment 2](retrieval_experiments.md#experiment-2-cross-encoder-reranking).
 
-**Current status.** Experimentally rejected in the notebook, on one question. The wider test points the other way.
+**Current status.** Tested, not adopted. It was rejected on one question, and the wider test points the other way.
 
 ## DD-09: Removing the reranker
 
@@ -175,7 +176,7 @@
 
 **Evidence from experiments.** The same as DD-08. The first question supports removal, and the 25-question test does not.
 
-**Current status.** In force, due for review. The pipeline follows the original decision until the owner changes it.
+**Current status.** In force. The reranker is kept as a labelled experiment. Rerankers can be tested again when there is a larger dataset.
 
 ## DD-10: LLM-based context selection
 
@@ -191,9 +192,9 @@
 
 **Trade-offs.** More tokens and more distractors. The model can still choose wrongly, and cannot use what was not retrieved.
 
-**Evidence from experiments.** None for answer quality. Recall@8 equals recall@5 (0.94) on this dataset, so the three extra chunks have not yet shown a benefit.
+**Evidence from experiments.** In [four hand-checked answers](answer_tests.md), each answer used the expected provision, once with unnecessary extra citations. Recall@8 equals recall@5 (0.94) on the dataset, so the three extra chunks have not yet shown a benefit.
 
-**Current status.** Provisional until answers are evaluated.
+**Current status.** Provisional until more answers are evaluated.
 
 ## DD-11: Citations
 
@@ -230,3 +231,21 @@
 **Evidence from experiments.** Indirect: embedding windows, a simple version of the idea, improved most metrics.
 
 **Current status.** Planned, not implemented.
+
+## DD-13: Model fallback
+
+**Problem.** `gemini-3.8-flash` returned `503 UNAVAILABLE` during periods of high demand. Retrieval had worked, but the user got no answer.
+
+**Options considered.** Fail at once, retry the same model, or retry and then use a second model.
+
+**Selected approach.** Up to three attempts on `gemini-3.8-flash`, waiting 5 and then 10 seconds, and then the same on `gemini-3.5-flash-lite`. If both fail, a clear error.
+
+**Why it was selected.** This is graceful degradation: a temporary problem at the provider costs some answer quality, perhaps, instead of the whole answer. Both models get the same prompt and the same sources.
+
+**Alternatives rejected.** Retrying alone was not enough, because all three attempts on the primary model failed in the recorded run. Only 5xx errors are retried, since repeating a request with a bad key cannot help.
+
+**Trade-offs.** The fallback may answer differently, and the two have not been compared. The command line prints which model answered. Both models come from one provider, so a wider outage still stops generation.
+
+**Evidence from experiments.** The [development log](../notebooks/02_development_log.ipynb) shows the fallback answering after three 503 errors. `tests/test_generation.py` covers the order, the waits and the case where both fail.
+
+**Current status.** Accepted.

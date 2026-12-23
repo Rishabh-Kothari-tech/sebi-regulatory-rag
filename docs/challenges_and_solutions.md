@@ -84,7 +84,7 @@ So 150 of the 153 wrong pages came from the failed search, and 3 from repeated t
 
 **Fix.** Partial. The prompt tells the model to separate governing provisions from similar ones. That cannot help when the right chunk was not retrieved.
 
-**Verification.** None for the prompt. The dataset records confusable provisions so that this can be tested.
+**Verification.** Limited. In [four hand-checked answers](answer_tests.md) each answer used the expected provision, but one also cited two similar rules that did not apply. The dataset records confusable provisions so that this can be tested properly.
 
 **Lesson learned.** Being relevant and being applicable are different things. Storing which chapter and entity type a chunk belongs to is a likely next step.
 

@@ -19,7 +19,12 @@ flowchart TD
     Q --> PR
     PR --> LLM["generation.py<br/>Gemini, with retry and fallback"]
     LLM --> ANS["Answer with [Source N] citations"]
+    RRF -.->|"experiment only"| CE["Cross-encoder reranker<br/>tested, then REMOVED"]
+    classDef removed fill:#f3f3f3,stroke:#999,color:#666,stroke-dasharray: 5 5
+    class CE removed
 ```
+
+The dashed box is not part of the pipeline. A cross-encoder was tested on the 25 fused candidates and taken out, and nothing in `src/sebi_rag/` loads it. [Experiment 2](retrieval_experiments.md#experiment-2-cross-encoder-reranking) has the results.
 
 ## Modules
 
@@ -56,9 +61,11 @@ A citation is only as good as the weakest step in this chain. The notebook lost 
 
 Eight chunks go to the model in fused order. The prompt asks it to find the provision that governs the question, set aside provisions that only sound similar, answer from the context alone, and say when the context is not enough.
 
-This is context selection by prompt. It is not a reranker and has not been evaluated as one. Its limits:
+Retrieval and understanding are separate steps. Retrieval compares text and decides which provisions the model sees. The model reads them and decides which one applies.
 
-- It can still pick the wrong provision.
+This is context selection by prompt. It is not a reranker and has not been evaluated as one. [Four answers](answer_tests.md) have been checked by hand. Its limits:
+
+- It can still pick the wrong provision, or cite similar ones next to the right one, as in [test 2](answer_tests.md#test-2-website-disclosure-retention).
 - It cannot use a provision that retrieval missed.
 - Eight chunks bring more distractors and more tokens than five.
 - A prompt can ask for legal accuracy but cannot guarantee it.
@@ -70,7 +77,7 @@ This is context selection by prompt. It is not a reranker and has not been evalu
 | Out-of-range offsets raise an error | The notebook returned the last page, which hid the page bug | None |
 | Corrected provision labels | Half of the labels were wrong or differently formatted ([details](challenges_and_solutions.md#2-the-heading-regex-mislabels-provisions)) | None, because labels are not indexed |
 | Retry and fallback restored | They were in the development log but missing from the final notebook | None |
-| Prompt headers use the corrected label | So that the model cites the right provision | None. It does change the prompt, and no Gemini run with it has been recorded |
+| Prompt headers use the corrected label | So that the model cites the right provision | None. It does change the prompt, and no Gemini run of this package has been recorded |
 | BM25 is rebuilt at start, not pickled | It is fast, and loading a pickle can execute code | None |
 | Embeddings are cached under a hash of the text and model | Avoids using stale vectors after a change | None |
 

@@ -6,7 +6,7 @@ A fluent answer is not evidence of a correct one. Retrieval and answers are judg
 |---|---|
 | Retrieval | **Measured** on 25 questions |
 | Citation checks | Code written and unit tested, **not run** on Gemini answers |
-| Answer quality | Rubric defined, **not run** |
+| Answer quality | **Four answers checked by hand** by the author, no score. The rubric has not been run on the dataset |
 
 ## Dataset
 
@@ -60,6 +60,10 @@ Rankings for each question are in `evaluation/results/retrieval.json`.
 
 ## Answer evaluation
 
+Four answers were read by the author in Colab: three used the right provision as expected, though one of those still needs its details checked, and one was a partial success because of extra citations. See [answer tests](answer_tests.md). Four questions are too few for a rate, and none is given.
+
+The rest of this section is the method for the full dataset, which has not been run.
+
 `run_answer_eval.py` saves one answer per question. It checks by code whether each `[Source N]` exists, whether the expected chunk was retrieved, and whether it was cited. A person fills in the rest:
 
 | Criterion | Pass if |
@@ -85,6 +89,6 @@ RAGAS scores answers with an LLM as the judge. The hard part here is noticing th
 
 ## Next steps
 
-1. Run the answer evaluation and publish the graded answers.
+1. Run the answer evaluation, save the raw answers and publish the grades.
 2. Have someone who knows the LODR Regulations review the labels.
 3. Collect at least 100 questions from people who have not read the document, and keep some aside as a final test.

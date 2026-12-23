@@ -19,6 +19,7 @@ The commit history covers the refactoring only. It has not been backdated to loo
 | 4 | `fix/citation-labels` | Corrected provision labels |
 | 5 | `feat/evaluation` | Dataset, metrics, results |
 | 6 | `docs/engineering-documentation` | README and `docs/` |
+| 7 | `docs/answer-tests-and-decisions` | Four answer tests, reranker status, fallback decision |
 
 The reranker has no pull request of its own. It was tested and dropped in the notebook, so adding it here only to remove it would invent history. The later test on 25 questions is part of the evaluation.
 
