@@ -20,12 +20,13 @@ The commit history covers the refactoring only. It has not been backdated to loo
 | 5 | `feat/evaluation` | Dataset, metrics, results |
 | 6 | `docs/engineering-documentation` | README and `docs/` |
 | 7 | `docs/answer-tests-and-decisions` | Four answer tests, reranker status, fallback decision |
+| 8 | `feat/answer-evidence` | Latest notebook, its prompt, answers checked against the PDF |
 
 The reranker has no pull request of its own. It was tested and dropped in the notebook, so adding it here only to remove it would invent history. The later test on 25 questions is part of the evaluation.
 
 ## Layout choices
 
-- **No separate copy of the notebook.** Both originals are kept, cleaned of personal details. A rewritten notebook would duplicate the package.
+- **No separate copy of the notebook.** All originals are kept, cleaned of personal details. A rewritten notebook would duplicate the package.
 - **Limitations and roadmap share a file,** because each limitation leads to a roadmap item.
 - **No project overview file.** The README covers it.
 - **Diagrams are Mermaid,** so they render on GitHub and show up in diffs. There are no screenshots, because there is no interface to show.

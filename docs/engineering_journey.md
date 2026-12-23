@@ -1,6 +1,6 @@
 # Engineering journey
 
-This is the order in which the project was built. Stages 1 to 9 happened in Colab and are reconstructed from the two notebooks in `notebooks/` and the author's notes. The notebooks carry no dates, so none are given. Stage 10 is the work in this repository, and its commit dates are real.
+This is the order in which the project was built. Stages 1 to 9 happened in Colab and are reconstructed from the notebooks in `notebooks/` and the author's notes. The notebooks carry no dates, so none are given. Stage 10 is the work in this repository, and its commit dates are real.
 
 ```mermaid
 flowchart LR
@@ -64,7 +64,7 @@ The model configured in the notebook was `gemini-3.8-flash`. Three separate fail
 2. A Colab Secrets timeout: the notebook could not read the secret, so Gemini was never contacted. The key was entered with `getpass` instead.
 3. `503 UNAVAILABLE`: the model was overloaded. This was a problem at the provider, not in retrieval or in the code.
 
-For the 503, the log adds three attempts with growing waits and then a second model. All three attempts on `gemini-3.8-flash` failed, and **`gemini-3.5-flash-lite` produced both successful answers in the record**.
+For the 503, the log adds three attempts with growing waits and then a second model. All three attempts on `gemini-3.8-flash` failed, and **`gemini-3.5-flash-lite` produced both answers in that log**.
 
 ## 7. Two investigations
 
@@ -78,11 +78,11 @@ A cross-encoder was tried on the top 25 fused results to move the right provisio
 
 ## 9. The simpler design
 
-The final notebook sends eight chunks and a prompt that asks the model to separate the governing provision from similar ones.
+The prototype notebook ends by sending eight chunks and a prompt that asks the model to separate the governing provision from similar ones.
 
-This version was not proven in the notebook. Its only recorded call ended in another 503, and by then the retry and fallback code had been dropped. The recorded answers come from the earlier version, with five chunks and a shorter prompt.
+This version was not proven in the notebook. Its only recorded call ended in another 503, and by then the retry and fallback code had been dropped. The answers in the development log come from the earlier version, with five chunks and a shorter prompt.
 
-The author later ran four questions in Colab. Each answer used the expected provision. One also cited two similar provisions that did not apply, so the revised prompt does not fully prevent over-citation. [Answer tests](answer_tests.md) has the details and what is missing from the record.
+A later notebook, `03_answer_tests.ipynb`, rewrote the prompt again, brought the fallback back and asked four questions. The primary model was unavailable each time, so the fallback answered. Each answer used the expected provision, but one listed rules for other entities and one cited a footnote that is no longer law. [Answer tests](answer_tests.md) has the details.
 
 ## 10. This repository
 

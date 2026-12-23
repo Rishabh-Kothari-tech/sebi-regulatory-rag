@@ -63,7 +63,7 @@ Eight chunks go to the model in fused order. The prompt asks it to find the prov
 
 Retrieval and understanding are separate steps. Retrieval compares text and decides which provisions the model sees. The model reads them and decides which one applies.
 
-This is context selection by prompt. It is not a reranker and has not been evaluated as one. [Four answers](answer_tests.md) have been checked by hand. Its limits:
+This is context selection by prompt. It is not a reranker and has not been evaluated as one. [Four answers](answer_tests.md) have been checked against the PDF. Its limits:
 
 - It can still pick the wrong provision, or cite similar ones next to the right one, as in [test 2](answer_tests.md#test-2-website-disclosure-retention).
 - It cannot use a provision that retrieval missed.
