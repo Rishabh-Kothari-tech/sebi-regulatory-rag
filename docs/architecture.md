@@ -59,7 +59,7 @@ A citation is only as good as the weakest step in this chain. The notebook lost 
 
 ## What the LLM does, and does not do
 
-Eight chunks go to the model in fused order. The prompt asks it to find the provision that governs the question, set aside provisions that only sound similar, answer from the context alone, and say when the context is not enough.
+Eight chunks go to the model in fused order. The prompt asks it to find the provision that answers the question, leave out regulations that are not needed, answer from the context alone, and say when the context is not enough.
 
 Retrieval and understanding are separate steps. Retrieval compares text and decides which provisions the model sees. The model reads them and decides which one applies.
 
@@ -76,7 +76,8 @@ This is context selection by prompt. It is not a reranker and has not been evalu
 |---|---|---|
 | Out-of-range offsets raise an error | The notebook returned the last page, which hid the page bug | None |
 | Corrected provision labels | Half of the labels were wrong or differently formatted ([details](challenges_and_solutions.md#2-the-heading-regex-mislabels-provisions)) | None, because labels are not indexed |
-| Retry and fallback restored | They were in the development log but missing from the final notebook | None |
+| Prompt instructions updated | They now match the latest notebook, [`03_answer_tests.ipynb`](../notebooks/03_answer_tests.ipynb), and a test keeps them the same | None |
+| Retries before the fallback | The latest notebook switches model after one 503. The package makes three attempts first, and also retries other 5xx errors | None |
 | Prompt headers use the corrected label | So that the model cites the right provision | None. It does change the prompt, and no Gemini run of this package has been recorded |
 | BM25 is rebuilt at start, not pickled | It is fast, and loading a pickle can execute code | None |
 | Embeddings are cached under a hash of the text and model | Avoids using stale vectors after a change | None |

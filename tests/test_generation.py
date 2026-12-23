@@ -1,3 +1,5 @@
+import json
+from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
@@ -7,7 +9,7 @@ from sebi_rag.chunking import Chunk
 from sebi_rag.config import Settings
 from sebi_rag.generation import GenerationUnavailableError, create_client, generate
 from sebi_rag.pipeline import answer_question
-from sebi_rag.prompts import build_prompt
+from sebi_rag.prompts import INSTRUCTIONS, build_prompt
 from sebi_rag.retrieval import RetrievedChunk
 
 SETTINGS = Settings()
@@ -49,6 +51,12 @@ def make_chunk(number):
         f"Text of {number}.",
         "sebi.pdf",
     )
+
+
+def test_prompt_matches_the_one_used_for_the_recorded_answers():
+    path = Path(__file__).parents[1] / "notebooks" / "03_answer_tests.ipynb"
+    cells = json.loads(path.read_text(encoding="utf-8"))["cells"]
+    assert any(INSTRUCTIONS in "".join(cell["source"]) for cell in cells)
 
 
 def test_prompt_contains_sources_pages_and_question():
